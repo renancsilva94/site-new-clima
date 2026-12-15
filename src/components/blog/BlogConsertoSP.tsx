@@ -38,8 +38,8 @@ const BlogPostLayout = ({ title, date, author, tag, children }: { title: string,
 );
 
 export const BlogConsertoSP = () => (
-  <BlogPostLayout tag="Conserto" title="Conserto de Ar Condicionado em SP: Diagnóstico Gratuito e Atendimento em 2h" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
-    <p>O ar condicionado quebrou? A New Clima atende em até 2 horas com diagnóstico gratuito em São Paulo e ABC. Identificamos o problema e apresentamos o orçamento antes de qualquer serviço.</p>
+  <BlogPostLayout tag="Conserto" title="Conserto de Ar Condicionado em SP: Diagnóstico Preciso e Atendimento em 2h" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
+    <p>O ar condicionado quebrou? A New Clima atende em até 2 horas com diagnóstico preciso em São Paulo e ABC. Identificamos o problema e apresentamos o orçamento antes de qualquer serviço.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Defeitos mais comuns e custos</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
@@ -57,7 +57,7 @@ export const BlogConsertoSP = () => (
     <ol className="list-decimal pl-6 space-y-2 my-4">
       <li>Contato pelo WhatsApp — descreva o problema e informe o endereço</li>
       <li>Agendamento no horário mais conveniente</li>
-      <li>Visita técnica com diagnóstico gratuito</li>
+      <li>Visita técnica com diagnóstico completo</li>
       <li>Orçamento apresentado antes de qualquer serviço</li>
       <li>Conserto no mesmo dia na maioria dos casos</li>
       <li>Garantia de 90 dias no serviço e nas peças</li>
@@ -70,12 +70,12 @@ export const BlogConsertoSP = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Precisa de conserto em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Até 2 horas · Conserto no mesmo dia · Garantia 90 dias · SP e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Até 2 horas · Conserto no mesmo dia · Garantia 90 dias · SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20conserto%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Conserto</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
-    <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">O diagnóstico é realmente gratuito?</h3>
-    <p>Sim. Você só paga se aprovar o orçamento e quiser prosseguir com o conserto.</p>
+    <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Como funciona o orçamento?</h3>
+    <p>Descreva o problema e mande fotos ou vídeo pelo WhatsApp. Com isso já passamos uma estimativa; o valor final é confirmado após o diagnóstico, antes de qualquer serviço.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Consertam todas as marcas?</h3>
     <p>Sim. LG, Samsung, Daikin, Midea, Fujitsu, Electrolux, Carrier, Springer e todas as demais marcas.</p>
   </BlogPostLayout>

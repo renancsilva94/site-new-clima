@@ -66,7 +66,7 @@ export const BlogPingandoAgua = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado pingando em SP? Resolvemos em até 2 horas.</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Desentupimento de dreno · Garantia de 90 dias · SP e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Desentupimento de dreno · Garantia de 90 dias · SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20pingando%20água." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Resolver Agora</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>

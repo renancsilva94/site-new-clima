@@ -72,8 +72,8 @@ export const BlogTemperatura = () => (
     <p>A diferença entre a temperatura interna e a temperatura externa não deve ultrapassar <strong>7°C a 10°C</strong>. Em dias muito quentes em São Paulo (35°C+), o ideal é manter o ambiente em torno de 25°C a 27°C — não em 18°C, que gera um choque de 17°C ao sair para a rua.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Seu ar condicionado não mantém a temperatura certa?</h3>
-      <p className="text-slate-600 text-sm mb-4">Pode ser falta de gás, filtro sujo ou equipamento subdimensionado · Diagnóstico gratuito</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20mantendo%20a%20temperatura%20certa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Pode ser falta de gás, filtro sujo ou equipamento subdimensionado · Diagnóstico preciso</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20mantendo%20a%20temperatura%20certa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Qual temperatura o governo recomenda para empresas?</h3>

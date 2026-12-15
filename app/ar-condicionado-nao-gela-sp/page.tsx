@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado Não Gela em São Paulo — Conserto Rápido | New Clima',
-  description: 'Ar condicionado ligado mas não gela em SP? Diagnóstico gratuito, conserto no mesmo dia. (11) 96346-2516.',
+  description: 'Ar condicionado ligado mas não gela em SP? Diagnóstico preciso, conserto no mesmo dia. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/ar-condicionado-nao-gela-sp',
   },
   openGraph: {
     title: 'Ar Condicionado Não Gela em São Paulo — Conserto Rápido | New Clima',
-    description: 'Ar condicionado ligado mas não gela em SP? Diagnóstico gratuito, conserto no mesmo dia. (11) 96346-2516.',
+    description: 'Ar condicionado ligado mas não gela em SP? Diagnóstico preciso, conserto no mesmo dia. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/ar-condicionado-nao-gela-sp',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

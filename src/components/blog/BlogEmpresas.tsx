@@ -75,7 +75,7 @@ export const BlogEmpresas = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Solicite uma proposta para sua empresa em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta personalizada · PMOC incluso · Contrato com SLA</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta personalizada · PMOC incluso · Contrato com SLA</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20uma%20proposta%20de%20manutenção%20de%20ar%20condicionado%20para%20minha%20empresa%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Proposta Empresarial</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>

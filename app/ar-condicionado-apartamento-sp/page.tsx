@@ -3,7 +3,7 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado para Apartamento em São Paulo | New Clima',
-  description: 'Instalação de ar condicionado em apartamentos em SP. Obra limpa, normas do condomínio e garantia por escrito. Visita gratuita. (11) 96346-2516.',
+  description: 'Instalação de ar condicionado em apartamentos em SP. Obra limpa, normas do condomínio e garantia por escrito. Orçamento pelo WhatsApp. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/ar-condicionado-apartamento-sp',
   },

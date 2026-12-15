@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado em São Paulo | Instalação e Manutenção | New Clima',
-  description: 'Instalação e manutenção de ar condicionado em São Paulo. Técnicos certificados. Orçamento gratuito: (11) 96346-2516.',
+  description: 'Instalação e manutenção de ar condicionado em São Paulo. Técnicos certificados. Orçamento pelo WhatsApp: (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/ar-condicionado-sao-paulo',
   },
   openGraph: {
     title: 'Ar Condicionado em São Paulo | Instalação e Manutenção | New Clima',
-    description: 'Instalação e manutenção de ar condicionado em São Paulo. Técnicos certificados. Orçamento gratuito: (11) 96346-2516.',
+    description: 'Instalação e manutenção de ar condicionado em São Paulo. Técnicos certificados. Orçamento pelo WhatsApp: (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/ar-condicionado-sao-paulo',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

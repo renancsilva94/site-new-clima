@@ -79,8 +79,8 @@ export const BlogQualAC = () => (
       </table>
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Não sabe qual modelo comprar? Consultamos gratuitamente.</h3>
-      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo ideal para o seu ambiente e orçamento · Sem compromisso</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Não sabe qual modelo comprar? A gente te ajuda a escolher.</h3>
+      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo ideal para o seu ambiente e orçamento · Atendimento em SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20ajuda%20para%20escolher%20o%20ar%20condicionado%20certo." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Consultar pelo WhatsApp</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>

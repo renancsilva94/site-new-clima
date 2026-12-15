@@ -94,7 +94,7 @@ export default function Footer() {
       {/* WhatsApp Float */}
       <div className="fixed bottom-6 right-6 z-[60] flex flex-col items-end gap-3 pointer-events-none">
         <div className="bg-white px-4 py-2 rounded-full shadow-xl border border-slate-100 text-sm font-bold text-slate-700 pointer-events-auto">
-          Orçamento grátis — resposta em 2h
+          Orçamento pelo WhatsApp — resposta em 2h
         </div>
         <div className="relative pointer-events-auto">
           <div className="absolute inset-0 bg-success rounded-full animate-ping opacity-25"></div>

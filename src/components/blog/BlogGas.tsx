@@ -86,8 +86,8 @@ export const BlogGas = () => (
     <p><strong>Atenção:</strong> se o gás acabou, existe um vazamento no sistema. Apenas recarregar sem localizar e reparar o vazamento é jogo perdido — em poucos meses o gás acaba de novo.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado não está gelando em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Verificamos o gás e identificamos vazamentos · Garantia de 90 dias</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando%20e%20pode%20ser%20problema%20de%20gás." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Verificamos o gás e identificamos vazamentos · Garantia de 90 dias</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando%20e%20pode%20ser%20problema%20de%20gás." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso misturar R32 com R410A?</h3>

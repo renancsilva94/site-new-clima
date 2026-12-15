@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'PMOC em São Paulo para Empresas | New Clima',
-  description: 'PMOC para empresas em São Paulo conforme a Lei 13.589 e a Portaria 3.523: plano, manutenções, relatórios e ART. Avaliação gratuita.',
+  description: 'PMOC para empresas em São Paulo conforme a Lei 13.589 e a Portaria 3.523: plano, manutenções, relatórios e ART. Proposta por escrito.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/pmoc-sao-paulo',
   },
   openGraph: {
     title: 'PMOC em São Paulo para Empresas | New Clima',
-    description: 'PMOC para empresas em São Paulo conforme a Lei 13.589 e a Portaria 3.523: plano, manutenções, relatórios e ART. Avaliação gratuita.',
+    description: 'PMOC para empresas em São Paulo conforme a Lei 13.589 e a Portaria 3.523: plano, manutenções, relatórios e ART. Proposta por escrito.',
     url: 'https://www.newclimaar.com.br/pmoc-sao-paulo',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

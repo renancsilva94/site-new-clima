@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Limpeza de Ar Condicionado em São Paulo | New Clima',
-  description: 'Limpeza profunda de ar condicionado em SP. Remove fungos, ácaros e mau cheiro com bactericida certificado. Visita gratuita. (11) 96346-2516.',
+  description: 'Limpeza profunda de ar condicionado em SP. Remove fungos, ácaros e mau cheiro com bactericida certificado. Orçamento pelo WhatsApp. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/limpeza-ar-condicionado-sp',
   },
   openGraph: {
     title: 'Limpeza de Ar Condicionado em São Paulo | New Clima',
-    description: 'Limpeza profunda de ar condicionado em SP. Remove fungos, ácaros e mau cheiro com bactericida certificado. Visita gratuita. (11) 96346-2516.',
+    description: 'Limpeza profunda de ar condicionado em SP. Remove fungos, ácaros e mau cheiro com bactericida certificado. Orçamento pelo WhatsApp. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/limpeza-ar-condicionado-sp',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

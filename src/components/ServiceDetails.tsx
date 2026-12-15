@@ -112,7 +112,7 @@ export const RegioesSectionService = () => {
           <h2 className="text-2xl md:text-3xl font-extrabold text-primary mb-2">
             Atendemos São Paulo e todo o ABC Paulista
           </h2>
-          <p className="text-slate-500">Visita técnica gratuita para qualquer bairro listado abaixo.</p>
+          <p className="text-slate-500">Atendemos todos os bairros listados abaixo.</p>
         </div>
 
         {/* Tabs */}
@@ -404,7 +404,7 @@ const FaqPreventivaSection = () => {
   const [openFaq, setOpenFaq] = React.useState<number | null>(null);
   const faqItems = [
     { question: "Com que frequência devo fazer manutenção preventiva no ar condicionado?", answer: "Para uso residencial, recomendamos a cada 6 meses. Em ambientes comerciais ou com uso intenso, o ideal é trimestralmente ou mensalmente via PMOC." },
-    { question: "O que é o PMOC e quem precisa ter?", answer: "PMOC é o Plano de Manutenção, Operação e Controle. A Lei 13.589/2018 e a Portaria 3.523/GM exigem o plano em edifícios de uso público e coletivo climatizados, e a RE-09 da Anvisa define os padrões de qualidade do ar. Na avaliação gratuita, verificamos se a exigência se aplica ao seu imóvel." },
+    { question: "O que é o PMOC e quem precisa ter?", answer: "PMOC é o Plano de Manutenção, Operação e Controle. A Lei 13.589/2018 e a Portaria 3.523/GM exigem o plano em edifícios de uso público e coletivo climatizados, e a RE-09 da Anvisa define os padrões de qualidade do ar. Na avaliação técnica, verificamos se a exigência se aplica ao seu imóvel." },
     { question: "Quais são os benefícios da manutenção preventiva?", answer: "O aparelho limpo e regulado gasta menos energia, dura mais, quebra menos e mantém o ar livre de fungos e bactérias acumulados no filtro e na serpentina." },
     { question: "A New Clima oferece contrato de manutenção programada?", answer: "Sim, oferecemos contratos personalizados para empresas e condomínios, incluindo visitas mensais, suporte prioritário e gestão completa do PMOC." },
     { question: "O que inclui uma manutenção preventiva completa?", answer: "Limpeza de filtros e serpentinas, higienização da bandeja de dreno, verificação da carga de gás, reaperto de conexões elétricas, testes de sensores e medição da corrente do compressor." }
@@ -603,7 +603,7 @@ const ServicosCorretivosSection = () => (
   </section>
 );
 
-export const ServiceCTA = ({ title, subtitle = "Peça uma visita técnica gratuita e receba o orçamento com garantia por escrito." }: { title: React.ReactNode, subtitle?: string }) => (
+export const ServiceCTA = ({ title, subtitle = "Envie fotos pelo WhatsApp e receba o orçamento com garantia por escrito." }: { title: React.ReactNode, subtitle?: string }) => (
   <section className="bg-[#0f172a] py-16 border-t border-white/5">
     <div className="container mx-auto px-4 text-center max-w-4xl">
       <span className="text-blue-400 text-xs font-bold tracking-[0.3em] uppercase mb-6 block">Pronto para começar?</span>

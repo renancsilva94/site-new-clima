@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado para Escritório em SP: Como Escolher e Quanto Custa',
-  description: 'Guia completo sobre ar condicionado para escritórios em São Paulo: tipos de sistema, BTU, PMOC e preços. Proposta gratuita para sua empresa.',
+  description: 'Guia completo sobre ar condicionado para escritórios em São Paulo: tipos de sistema, BTU, PMOC e preços. Proposta por escrito para sua empresa.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/blog/ar-condicionado-escritorio-sp',
   },
   openGraph: {
     title: 'Ar Condicionado para Escritório em SP: Como Escolher e Quanto Custa',
-    description: 'Guia completo sobre ar condicionado para escritórios em São Paulo: tipos de sistema, BTU, PMOC e preços. Proposta gratuita para sua empresa.',
+    description: 'Guia completo sobre ar condicionado para escritórios em São Paulo: tipos de sistema, BTU, PMOC e preços. Proposta por escrito para sua empresa.',
     url: 'https://www.newclimaar.com.br/blog/ar-condicionado-escritorio-sp',
     type: 'article',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

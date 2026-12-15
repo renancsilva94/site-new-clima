@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado Desligando Sozinho em São Paulo | New Clima',
-  description: 'Ar condicionado que desliga sozinho em SP? Diagnóstico gratuito e conserto rápido. (11) 96346-2516.',
+  description: 'Ar condicionado que desliga sozinho em SP? Diagnóstico preciso e conserto rápido. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/ar-condicionado-desligando-sozinho-sp',
   },
   openGraph: {
     title: 'Ar Condicionado Desligando Sozinho em São Paulo | New Clima',
-    description: 'Ar condicionado que desliga sozinho em SP? Diagnóstico gratuito e conserto rápido. (11) 96346-2516.',
+    description: 'Ar condicionado que desliga sozinho em SP? Diagnóstico preciso e conserto rápido. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/ar-condicionado-desligando-sozinho-sp',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

@@ -73,9 +73,9 @@ export const BlogDesligaSozinho = () => (
     </ul>
     <p>Se o problema persistir após essas verificações, é hora de chamar um técnico. Continuar forçando o equipamento pode transformar um conserto simples em substituição de compressor.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Diagnóstico gratuito em São Paulo</h3>
-      <p className="text-slate-600 text-sm mb-4">Atendemos em até 2 horas · Diagnóstico sem custo · Orçamento antes de qualquer serviço</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20desligando%20sozinho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <h3 className="text-lg font-bold text-primary mb-2">Diagnóstico preciso em São Paulo</h3>
+      <p className="text-slate-600 text-sm mb-4">Atendemos em até 2 horas · Diagnóstico preciso · Orçamento antes de qualquer serviço</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20desligando%20sozinho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado desligando sozinho pode pegar fogo?</h3>

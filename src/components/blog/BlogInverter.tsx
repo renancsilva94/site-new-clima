@@ -74,14 +74,14 @@ export const BlogInverter = () => (
     <p>A frequência de manutenção é a mesma — semestral para uso residencial. Porém, o Inverter tem placa eletrônica mais sofisticada, e o conserto em caso de queima é mais caro. Por isso, a manutenção preventiva é ainda mais importante para proteger o investimento.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Quer instalar um Inverter em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo certo para o seu ambiente · Visita gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo certo para o seu ambiente · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Tenho%20interesse%20em%20instalar%20um%20ar%20condicionado%20Inverter." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Falar com Especialista</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Inverter funciona em 110V e 220V?</h3>
     <p>A maioria dos modelos Inverter disponíveis no Brasil é bivolt — funciona em 110V e 220V automaticamente. Verifique sempre a etiqueta do equipamento antes da instalação.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso trocar um convencional por Inverter na mesma instalação?</h3>
-    <p>Sim, desde que a bitola do cabo elétrico e o disjuntor sejam compatíveis com a carga do novo equipamento. Nossa equipe verifica tudo na visita técnica gratuita.</p>
+    <p>Sim, desde que a bitola do cabo elétrico e o disjuntor sejam compatíveis com a carga do novo equipamento. Nossa equipe verifica tudo na visita técnica.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Quais marcas de Inverter são mais recomendadas em SP?</h3>
     <p>LG, Samsung, Daikin, Midea e Fujitsu são as mais vendidas e com melhor assistência técnica em São Paulo. A New Clima instala e faz manutenção em todas essas marcas.</p>
   </BlogPostLayout>

@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado Vazando Água em São Paulo | New Clima',
-  description: 'Ar condicionado pingando em SP? Atendimento em até 2 horas. Diagnóstico gratuito. (11) 96346-2516.',
+  description: 'Ar condicionado pingando em SP? Atendimento em até 2 horas. Diagnóstico preciso. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/ar-condicionado-vazando-agua-sp',
   },
   openGraph: {
     title: 'Ar Condicionado Vazando Água em São Paulo | New Clima',
-    description: 'Ar condicionado pingando em SP? Atendimento em até 2 horas. Diagnóstico gratuito. (11) 96346-2516.',
+    description: 'Ar condicionado pingando em SP? Atendimento em até 2 horas. Diagnóstico preciso. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/ar-condicionado-vazando-agua-sp',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

@@ -110,7 +110,7 @@ export const BlogCustoPMOC = () => (
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* Valores de referência para São Paulo e ABC Paulista em 2026. O custo exato depende da localização, número de equipamentos e frequência de visitas. Solicite uma proposta gratuita.</p>
+    <p className="text-sm text-slate-500 italic">* Valores de referência para São Paulo e ABC Paulista em 2026. O custo exato depende da localização, número de equipamentos e frequência de visitas. Solicite uma proposta.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que está incluso no contrato de PMOC?</h2>
 
@@ -172,11 +172,11 @@ export const BlogCustoPMOC = () => (
 
     <p>A New Clima Ar Condicionado elabora e executa contratos de PMOC em São Paulo e ABC Paulista (Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Mauá). Nossa equipe é certificada pelas principais marcas do mercado e entrega toda a documentação necessária para a Vigilância Sanitária.</p>
 
-    <p>Fazemos o levantamento dos seus equipamentos gratuitamente e entregamos a proposta no mesmo dia.</p>
+    <p>Fazemos o levantamento dos seus equipamentos e entregamos a proposta no mesmo dia.</p>
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Solicite sua proposta de PMOC gratuitamente</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Solicite sua proposta de PMOC</h3>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
       <div className="flex flex-col sm:flex-row gap-3">
         <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20uma%20proposta%20de%20PMOC%20para%20minha%20empresa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
           Solicitar Proposta pelo WhatsApp

@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: { slug?: string[] }
 
   return {
     title: 'New Clima Ar | Instalação e Manutenção de Ar Condicionado em SP e ABC Paulista',
-    description: 'Instalação e manutenção de ar condicionado em São Paulo e ABC. 7 anos de experiência, técnicos certificados e visita gratuita. Ligue (11) 96346-2516.',
+    description: 'Instalação e manutenção de ar condicionado em São Paulo e ABC. 7 anos de experiência, técnicos certificados e garantia por escrito. Ligue (11) 96346-2516.',
     alternates: { canonical },
     robots: { index: true, follow: true },
   }

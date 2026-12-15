@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Ar Condicionado Não Gela: 7 Causas e Como Resolver em SP',
-  description: 'Ar condicionado ligado mas não gela? Veja as 7 causas mais comuns em São Paulo, como identificar cada uma e quando chamar um técnico. Diagnóstico gratuito.',
+  description: 'Ar condicionado ligado mas não gela? Veja as 7 causas mais comuns em São Paulo, como identificar cada uma e quando chamar um técnico. Diagnóstico preciso.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/blog/ar-condicionado-nao-gela',
   },
   openGraph: {
     title: 'Ar Condicionado Não Gela: 7 Causas e Como Resolver em SP',
-    description: 'Ar condicionado ligado mas não gela? Veja as 7 causas mais comuns em São Paulo, como identificar cada uma e quando chamar um técnico. Diagnóstico gratuito.',
+    description: 'Ar condicionado ligado mas não gela? Veja as 7 causas mais comuns em São Paulo, como identificar cada uma e quando chamar um técnico. Diagnóstico preciso.',
     url: 'https://www.newclimaar.com.br/blog/ar-condicionado-nao-gela',
     type: 'article',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

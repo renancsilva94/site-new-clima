@@ -73,14 +73,14 @@ export const BlogInverter = () => (
     <p>A frequência de manutenção é a mesma — semestral para uso residencial. Porém, o Inverter tem placa eletrônica mais sofisticada, e o conserto em caso de queima é mais caro. Por isso, a manutenção preventiva é ainda mais importante para proteger o investimento.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Quer instalar um Inverter em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo certo para o seu ambiente · Visita gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo certo para o seu ambiente · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Tenho%20interesse%20em%20instalar%20um%20ar%20condicionado%20Inverter." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Falar com Especialista</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Inverter funciona em 110V e 220V?</h3>
     <p>A maioria dos modelos Inverter disponíveis no Brasil é bivolt — funciona em 110V e 220V automaticamente. Verifique sempre a etiqueta do equipamento antes da instalação.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso trocar um convencional por Inverter na mesma instalação?</h3>
-    <p>Sim, desde que a bitola do cabo elétrico e o disjuntor sejam compatíveis com a carga do novo equipamento. Nossa equipe verifica tudo na visita técnica gratuita.</p>
+    <p>Sim, desde que a bitola do cabo elétrico e o disjuntor sejam compatíveis com a carga do novo equipamento. Nossa equipe verifica tudo na visita técnica.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Quais marcas de Inverter são mais recomendadas em SP?</h3>
     <p>LG, Samsung, Daikin, Midea e Fujitsu são as mais vendidas e com melhor assistência técnica em São Paulo. A New Clima instala e faz manutenção em todas essas marcas.</p>
   </BlogPostLayout>
@@ -132,14 +132,14 @@ export const BlogApartamento = () => (
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale com quem conhece os condomínios de SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Obra limpa · Aprovada pelo síndico · Visita gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Obra limpa · Aprovada pelo síndico · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20instalar%20ar%20condicionado%20no%20meu%20apartamento." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Orçamento</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Preciso de autorização do condomínio para instalar?</h3>
     <p>Sim. A maioria dos condomínios exige comunicação prévia ou aprovação formal. A New Clima orienta sobre os documentos necessários e, se solicitado, emite declaração de responsabilidade técnica para o condomínio.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">E se o condomínio não permitir condensadora na fachada?</h3>
-    <p>Existem alternativas: condensadora na varanda técnica, shaft ou duto interno. Em último caso, alguns modelos de cassete ou piso-teto não precisam de condensadora externa. Avaliamos a melhor solução na visita técnica gratuita.</p>
+    <p>Existem alternativas: condensadora na varanda técnica, shaft ou duto interno. Em último caso, alguns modelos de cassete ou piso-teto não precisam de condensadora externa. Avaliamos a melhor solução na visita técnica.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">A instalação pode causar infiltração no apartamento de baixo?</h3>
     <p>Não, desde que o dreno seja instalado corretamente. A tubulação de drenagem deve ser direcionada para o ralo mais próximo ou para fora do prédio conforme as normas do condomínio. A New Clima garante instalação de dreno sem vazamentos.</p>
   </BlogPostLayout>
@@ -182,7 +182,7 @@ export const BlogBTUs = () => (
       BTUs = Área (m²) × 600
     </div>
     <p>Exemplo: quarto de 15m² → 15 × 600 = 9.000 BTUs</p>
-    <p>Para ambientes comerciais ou com alta carga térmica, o cálculo é mais complexo e deve ser feito por um técnico — a New Clima realiza esse cálculo gratuitamente na visita técnica.</p>
+    <p>Para ambientes comerciais ou com alta carga térmica, o cálculo é mais complexo e deve ser feito por um técnico — a New Clima realiza esse cálculo na visita técnica.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Erros comuns na escolha de BTUs em SP</h2>
     <ul className="list-disc pl-6 space-y-2 my-4">
       <li><strong>Subestimar o ambiente:</strong> comprar 9.000 BTUs para um quarto de 20m² — o aparelho não consegue resfriar e fica em sobrecarga constante</li>
@@ -192,8 +192,8 @@ export const BlogBTUs = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Não sabe quantos BTUs precisa? A gente calcula.</h3>
-      <p className="text-slate-600 text-sm mb-4">Visita técnica gratuita · Cálculo personalizado · Indicação do modelo ideal</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20ajuda%20para%20calcular%20os%20BTUs%20do%20meu%20ambiente." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Calcular Grátis pelo WhatsApp</a>
+      <p className="text-slate-600 text-sm mb-4">Orçamento pelo WhatsApp · Cálculo personalizado · Indicação do modelo ideal</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20ajuda%20para%20calcular%20os%20BTUs%20do%20meu%20ambiente." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Calcular pelo WhatsApp</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso usar 9.000 BTUs em uma sala de 25m²?</h3>
@@ -257,7 +257,7 @@ export const BlogPMOC = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Precisa de PMOC para sua empresa em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20elaborar%20o%20PMOC%20para%20minha%20empresa%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Proposta</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -316,7 +316,7 @@ export const BlogRoundCassette = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale o Round Cassette com quem tem experiência</h3>
-      <p className="text-slate-600 text-sm mb-4">Instalação e manutenção de cassetes em SP e ABC · Visita técnica gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Instalação e manutenção de cassetes em SP e ABC · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Tenho%20interesse%20na%20instalação%20do%20LG%20Round%20Cassette." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Instalação</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -450,7 +450,7 @@ export const BlogQuarto = () => (
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale o ar condicionado do seu quarto com segurança</h3>
-      <p className="text-slate-600 text-sm mb-4">Visita técnica gratuita · Indicamos a posição ideal · Obra limpa · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Orçamento pelo WhatsApp · Indicamos a posição ideal · Obra limpa · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20instalar%20ar%20condicionado%20no%20meu%20quarto%20e%20gostaria%20de%20orientação." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
         Falar com Especialista pelo WhatsApp
       </a>
@@ -554,7 +554,7 @@ export const BlogEmpresas = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Solicite uma proposta para sua empresa em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta personalizada · PMOC incluso · Contrato com SLA</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta personalizada · PMOC incluso · Contrato com SLA</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20uma%20proposta%20de%20manutenção%20de%20ar%20condicionado%20para%20minha%20empresa%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Proposta Empresarial</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -618,7 +618,7 @@ export const BlogPMOCObrigatorio = () => (
     </ol>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Regularize o PMOC da sua empresa agora</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa para a Vigilância Sanitária</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa para a Vigilância Sanitária</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20regularizar%20o%20PMOC%20da%20minha%20empresa%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Falar com Especialista</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -728,7 +728,7 @@ export const BlogPMOCCondominio = () => (
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">PMOC para o seu condomínio em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta para apresentar em assembleia · ART por engenheiro parceiro · Relatórios mensais</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta para apresentar em assembleia · ART por engenheiro parceiro · Relatórios mensais</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Sou%20síndico%20e%20preciso%20de%20PMOC%20para%20o%20meu%20condomínio%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Proposta</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -814,7 +814,7 @@ export const BlogCustoPMOC = () => (
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* Valores de referência para São Paulo e ABC Paulista em 2026. O custo exato depende da localização, número de equipamentos e frequência de visitas. Solicite uma proposta gratuita.</p>
+    <p className="text-sm text-slate-500 italic">* Valores de referência para São Paulo e ABC Paulista em 2026. O custo exato depende da localização, número de equipamentos e frequência de visitas. Solicite uma proposta.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que está incluso no contrato de PMOC?</h2>
 
@@ -876,11 +876,11 @@ export const BlogCustoPMOC = () => (
 
     <p>A New Clima Ar Condicionado elabora e executa contratos de PMOC em São Paulo e ABC Paulista (Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Mauá). Nossa equipe é certificada pelas principais marcas do mercado e entrega toda a documentação necessária para a Vigilância Sanitária.</p>
 
-    <p>Fazemos o levantamento dos seus equipamentos gratuitamente e entregamos a proposta no mesmo dia.</p>
+    <p>Fazemos o levantamento dos seus equipamentos e entregamos a proposta no mesmo dia.</p>
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Solicite sua proposta de PMOC gratuitamente</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Solicite sua proposta de PMOC</h3>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Proposta no mesmo dia · ART por engenheiro parceiro · Documentação completa</p>
       <div className="flex flex-col sm:flex-row gap-3">
         <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20uma%20proposta%20de%20PMOC%20para%20minha%20empresa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
           Solicitar Proposta pelo WhatsApp
@@ -993,8 +993,8 @@ export const BlogCustoInstalacao = () => (
     </ul>
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Orçamento gratuito de instalação em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Visita técnica gratuita · Orçamento no mesmo dia · Obra limpa · Garantia por escrito</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Orçamento de instalação em SP</h3>
+      <p className="text-slate-600 text-sm mb-4">Orçamento no mesmo dia pelo WhatsApp · Obra limpa · Garantia por escrito</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20um%20orçamento%20de%20instalação%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
         Solicitar Orçamento pelo WhatsApp
       </a>
@@ -1059,8 +1059,8 @@ export const BlogQualAC = () => (
       </table>
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Não sabe qual modelo comprar? Consultamos gratuitamente.</h3>
-      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo ideal para o seu ambiente e orçamento · Sem compromisso</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Não sabe qual modelo comprar? A gente te ajuda a escolher.</h3>
+      <p className="text-slate-600 text-sm mb-4">Indicamos o modelo ideal para o seu ambiente e orçamento · Atendimento em SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20ajuda%20para%20escolher%20o%20ar%20condicionado%20certo." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Consultar pelo WhatsApp</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1164,7 +1164,7 @@ export const BlogSplitMultiSplitApartamento = () => (
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Não sabe qual escolher? A gente te ajuda.</h3>
-      <p className="text-slate-600 text-sm mb-4">Visita técnica gratuita · Projeto personalizado · Respeitamos as normas do seu condomínio</p>
+      <p className="text-slate-600 text-sm mb-4">Orçamento pelo WhatsApp · Projeto personalizado · Respeitamos as normas do seu condomínio</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20instalar%20ar%20condicionado%20no%20meu%20apartamento%20e%20gostaria%20de%20uma%20orientação." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
         Falar com Especialista pelo WhatsApp
       </a>
@@ -1562,9 +1562,9 @@ export const BlogDesligaSozinho = () => (
     </ul>
     <p>Se o problema persistir após essas verificações, é hora de chamar um técnico. Continuar forçando o equipamento pode transformar um conserto simples em substituição de compressor.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Diagnóstico gratuito em São Paulo</h3>
-      <p className="text-slate-600 text-sm mb-4">Atendemos em até 2 horas · Diagnóstico sem custo · Orçamento antes de qualquer serviço</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20desligando%20sozinho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <h3 className="text-lg font-bold text-primary mb-2">Diagnóstico preciso em São Paulo</h3>
+      <p className="text-slate-600 text-sm mb-4">Atendemos em até 2 horas · Diagnóstico preciso · Orçamento antes de qualquer serviço</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20desligando%20sozinho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado desligando sozinho pode pegar fogo?</h3>
@@ -1663,8 +1663,8 @@ export const BlogTemperatura = () => (
     <p>A diferença entre a temperatura interna e a temperatura externa não deve ultrapassar <strong>7°C a 10°C</strong>. Em dias muito quentes em São Paulo (35°C+), o ideal é manter o ambiente em torno de 25°C a 27°C — não em 18°C, que gera um choque de 17°C ao sair para a rua.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Seu ar condicionado não mantém a temperatura certa?</h3>
-      <p className="text-slate-600 text-sm mb-4">Pode ser falta de gás, filtro sujo ou equipamento subdimensionado · Diagnóstico gratuito</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20mantendo%20a%20temperatura%20certa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Pode ser falta de gás, filtro sujo ou equipamento subdimensionado · Diagnóstico preciso</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20mantendo%20a%20temperatura%20certa." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Qual temperatura o governo recomenda para empresas?</h3>
@@ -1769,8 +1769,8 @@ export const BlogGas = () => (
     <p><strong>Atenção:</strong> se o gás acabou, existe um vazamento no sistema. Apenas recarregar sem localizar e reparar o vazamento é jogo perdido — em poucos meses o gás acaba de novo.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado não está gelando em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Verificamos o gás e identificamos vazamentos · Garantia de 90 dias</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando%20e%20pode%20ser%20problema%20de%20gás." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Verificamos o gás e identificamos vazamentos · Garantia de 90 dias</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando%20e%20pode%20ser%20problema%20de%20gás." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso misturar R32 com R410A?</h3>
@@ -1816,8 +1816,8 @@ export const BlogNaoGela = () => (
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado não está gelando em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Atendimento em até 2h · Conserto no mesmo dia · Garantia de 90 dias</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Atendimento em até 2h · Conserto no mesmo dia · Garantia de 90 dias</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20está%20gelando." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado novo não gela — é normal?</h3>
@@ -1858,7 +1858,7 @@ export const BlogPingandoAgua = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado pingando em SP? Resolvemos em até 2 horas.</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Desentupimento de dreno · Garantia de 90 dias · SP e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Desentupimento de dreno · Garantia de 90 dias · SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20pingando%20água." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Resolver Agora</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1919,8 +1919,8 @@ export const BlogLimpezaSP = () => (
 );
 
 export const BlogConsertoSP = () => (
-  <BlogPostLayout tag="Conserto" title="Conserto de Ar Condicionado em SP: Diagnóstico Gratuito e Atendimento em 2h" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
-    <p>O ar condicionado quebrou? A New Clima atende em até 2 horas com diagnóstico gratuito em São Paulo e ABC. Identificamos o problema e apresentamos o orçamento antes de qualquer serviço.</p>
+  <BlogPostLayout tag="Conserto" title="Conserto de Ar Condicionado em SP: Diagnóstico Preciso e Atendimento em 2h" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
+    <p>O ar condicionado quebrou? A New Clima atende em até 2 horas com diagnóstico preciso em São Paulo e ABC. Identificamos o problema e apresentamos o orçamento antes de qualquer serviço.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Defeitos mais comuns e custos</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
@@ -1938,7 +1938,7 @@ export const BlogConsertoSP = () => (
     <ol className="list-decimal pl-6 space-y-2 my-4">
       <li>Contato pelo WhatsApp — descreva o problema e informe o endereço</li>
       <li>Agendamento no horário mais conveniente</li>
-      <li>Visita técnica com diagnóstico gratuito</li>
+      <li>Visita técnica com diagnóstico completo</li>
       <li>Orçamento apresentado antes de qualquer serviço</li>
       <li>Conserto no mesmo dia na maioria dos casos</li>
       <li>Garantia de 90 dias no serviço e nas peças</li>
@@ -1951,12 +1951,12 @@ export const BlogConsertoSP = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Precisa de conserto em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Até 2 horas · Conserto no mesmo dia · Garantia 90 dias · SP e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Até 2 horas · Conserto no mesmo dia · Garantia 90 dias · SP e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20conserto%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Conserto</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
-    <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">O diagnóstico é realmente gratuito?</h3>
-    <p>Sim. Você só paga se aprovar o orçamento e quiser prosseguir com o conserto.</p>
+    <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Como funciona o orçamento?</h3>
+    <p>Descreva o problema e mande fotos ou vídeo pelo WhatsApp. Com isso já passamos uma estimativa; o valor final é confirmado após o diagnóstico, antes de qualquer serviço.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Consertam todas as marcas?</h3>
     <p>Sim. LG, Samsung, Daikin, Midea, Fujitsu, Electrolux, Carrier, Springer e todas as demais marcas.</p>
   </BlogPostLayout>
@@ -2032,7 +2032,7 @@ export const BlogArCondicionadoSala = () => (
     <p>Salas integradas com cozinha (open concept) têm carga térmica muito maior — o fogão e eletrodomésticos geram calor constantemente. Nesses casos, acrescente 20% a 30% nos BTUs calculados e considere posicionar o ar condicionado na parte da sala, longe da cozinha.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale o ar condicionado ideal para sua sala em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Calculamos o BTU certo · Indicamos o modelo ideal · Visita gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Calculamos o BTU certo · Indicamos o modelo ideal · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20instalar%20ar%20condicionado%20na%20minha%20sala%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Instalação</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -2076,7 +2076,7 @@ export const BlogEscritorioSP = () => (
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Solicite proposta para seu escritório em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Levantamento gratuito · Projeto técnico · PMOC incluso · Garantia por escrito</p>
+      <p className="text-slate-600 text-sm mb-4">Levantamento técnico · Projeto técnico · PMOC incluso · Garantia por escrito</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Preciso%20de%20ar%20condicionado%20para%20meu%20escritório%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Proposta</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -2163,8 +2163,8 @@ export const BlogBarulhento = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado barulhento em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Atendimento em até 2h · Garantia de 90 dias · SP e ABC</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20fazendo%20barulho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Atendimento em até 2h · Garantia de 90 dias · SP e ABC</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20está%20fazendo%20barulho%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado novo faz barulho — é normal?</h3>
@@ -2203,8 +2203,8 @@ export const BlogNaoLiga = () => (
     <p>Se o disjuntor desarma toda vez que você tenta ligar o ar condicionado, pode ser curto no compressor, compressor travado ou disjuntor subdimensionado. <strong>Não force religar várias vezes</strong> — isso pode queimar o compressor ou a fiação. Chame um técnico.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Ar condicionado não liga em SP?</h3>
-      <p className="text-slate-600 text-sm mb-4">Diagnóstico gratuito · Atendimento em até 2h · Conserto no mesmo dia · Garantia 90 dias</p>
-      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20liga%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Diagnóstico Gratuito</a>
+      <p className="text-slate-600 text-sm mb-4">Diagnóstico preciso · Atendimento em até 2h · Conserto no mesmo dia · Garantia 90 dias</p>
+      <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Meu%20ar%20condicionado%20não%20liga%20e%20preciso%20de%20diagnóstico." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Pedir Diagnóstico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado não liga após queda de energia — é normal?</h3>

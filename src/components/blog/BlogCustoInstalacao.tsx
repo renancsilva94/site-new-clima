@@ -119,8 +119,8 @@ export const BlogCustoInstalacao = () => (
     </ul>
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
-      <h3 className="text-lg font-bold text-primary mb-2">Orçamento gratuito de instalação em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Visita técnica gratuita · Orçamento no mesmo dia · Obra limpa · Garantia por escrito</p>
+      <h3 className="text-lg font-bold text-primary mb-2">Orçamento de instalação em SP</h3>
+      <p className="text-slate-600 text-sm mb-4">Orçamento no mesmo dia pelo WhatsApp · Obra limpa · Garantia por escrito</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20um%20orçamento%20de%20instalação%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
         Solicitar Orçamento pelo WhatsApp
       </a>

@@ -103,28 +103,28 @@ const RegionLayout = ({ region, title, description, neighborhoods, children, nav
 );
 
 export const SaoPauloRegion = ({ navigate }: { navigate: (p: any) => void }) => (
-  <RegionLayout region="São Paulo" title="Instalação e Manutenção de Ar Condicionado em São Paulo (SP)" description="Atendimento especializado em ar condicionado em toda a capital paulista. Instalação, limpeza e manutenção com técnicos certificados em SP. Orçamento gratuito." neighborhoods={["Moema","Vila Mariana","Saúde","Ipiranga","Pinheiros","Vila Madalena","Perdizes","Santana","Tatuapé","Anália Franco","Mooca","Brooklin","Campo Belo","Morumbi","Jardins","Itaim Bibi","Lapa","Pompéia"]} showInstallation showMaintenance navigate={navigate}>
+  <RegionLayout region="São Paulo" title="Instalação e Manutenção de Ar Condicionado em São Paulo (SP)" description="Atendimento especializado em ar condicionado em toda a capital paulista. Instalação, limpeza e manutenção com técnicos certificados em SP. Orçamento pelo WhatsApp." neighborhoods={["Moema","Vila Mariana","Saúde","Ipiranga","Pinheiros","Vila Madalena","Perdizes","Santana","Tatuapé","Anália Franco","Mooca","Brooklin","Campo Belo","Morumbi","Jardins","Itaim Bibi","Lapa","Pompéia"]} showInstallation showMaintenance navigate={navigate}>
     <p>A <strong>New Clima Ar Condicionado</strong> é referência em climatização na cidade de <strong>São Paulo</strong>. Desde 2018 atendemos todas as zonas da capital, oferecendo soluções completas para residências, apartamentos e empresas.</p>
     <h2 className="text-2xl font-bold text-primary">Instalação de Ar Condicionado em SP</h2>
     <p>Nossa equipe realiza instalações limpas em bairros como <strong>Moema, Jardins, Itaim Bibi, Vila Mariana e Pinheiros</strong>, utilizando varandas técnicas ou suportes reforçados, sempre respeitando o regimento interno.</p>
     <h2 className="text-2xl font-bold text-primary">Manutenção e PMOC em São Paulo</h2>
     <p>Atendemos escritórios nos principais polos corporativos de SP: <strong>Avenida Paulista, Faria Lima, Berrini e Alphaville</strong>. Oferecemos gestão completa do <strong>PMOC</strong>, garantindo conformidade com a Lei 13.589/2018.</p>
     <h2 className="text-2xl font-bold text-primary">Perguntas Frequentes</h2>
-    <p><strong>Quanto custa instalar ar condicionado em São Paulo?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia. A visita técnica é gratuita.</p>
+    <p><strong>Quanto custa instalar ar condicionado em São Paulo?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia.</p>
     <p><strong>Vocês atendem em apartamentos com regras de condomínio?</strong><br />Sim. Somos especialistas em instalações em prédios e condomínios de SP.</p>
     <p><strong>Qual o prazo de atendimento em São Paulo?</strong><br />Respondemos em até 2 horas no WhatsApp, em horário comercial. Para emergências, atendemos em até 4 horas.</p>
   </RegionLayout>
 );
 
 export const SantoAndreRegion = ({ navigate }: { navigate: (p: any) => void }) => (
-  <RegionLayout region="Santo André" title="Ar Condicionado em Santo André: Instalação e Manutenção" description="Instalação e manutenção de ar condicionado em Santo André. Técnicos certificados, orçamento gratuito e atendimento rápido em toda a cidade." neighborhoods={["Bairro Jardim","Campestre","Vila Assunção","Vila Gilda","Vila Bastos","Utinga","Santa Teresinha","Parque das Nações","Centro","Vila Pires","Jardim Bela Vista","Vila Alzira","Paraíso"]} showInstallation showCleaning navigate={navigate}>
+  <RegionLayout region="Santo André" title="Ar Condicionado em Santo André: Instalação e Manutenção" description="Instalação e manutenção de ar condicionado em Santo André. Técnicos certificados, orçamento pelo WhatsApp e atendimento rápido em toda a cidade." neighborhoods={["Bairro Jardim","Campestre","Vila Assunção","Vila Gilda","Vila Bastos","Utinga","Santa Teresinha","Parque das Nações","Centro","Vila Pires","Jardim Bela Vista","Vila Alzira","Paraíso"]} showInstallation showCleaning navigate={navigate}>
     <p>A <strong>New Clima Ar Condicionado</strong> atende toda a cidade de <strong>Santo André</strong> com serviços de instalação, manutenção e limpeza de ar condicionado.</p>
     <h2 className="text-2xl font-bold text-primary">Instalação de Ar Condicionado em Santo André</h2>
     <p>Atendemos residências e comércios em bairros como <strong>Campestre, Vila Assunção, Bairro Jardim, Utinga e Vila Pires</strong>.</p>
     <h2 className="text-2xl font-bold text-primary">Manutenção e Limpeza em Santo André</h2>
     <p>Oferecemos higienização profissional com bactericida para residências, clínicas, escritórios e comércios em Santo André.</p>
     <h2 className="text-2xl font-bold text-primary">Perguntas Frequentes</h2>
-    <p><strong>Quanto custa instalar ar condicionado em Santo André?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia. A visita técnica é gratuita.</p>
+    <p><strong>Quanto custa instalar ar condicionado em Santo André?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia.</p>
     <p><strong>Vocês atendem no Centro de Santo André?</strong><br />Sim, atendemos toda a cidade de Santo André incluindo Centro, Campestre e Vila Assunção.</p>
     <p><strong>Fazem manutenção de ar condicionado em Santo André?</strong><br />Sim. Realizamos manutenção preventiva, corretiva e limpeza profunda de todas as marcas.</p>
   </RegionLayout>
@@ -145,28 +145,28 @@ export const SaoBernardoRegion = ({ navigate }: { navigate: (p: any) => void }) 
 );
 
 export const SaoCaetanoRegion = ({ navigate }: { navigate: (p: any) => void }) => (
-  <RegionLayout region="São Caetano do Sul" title="Ar Condicionado em São Caetano do Sul: Instalação Premium" description="Instalação e manutenção de ar condicionado em São Caetano do Sul. Serviço premium para residências, clínicas e empresas. Orçamento gratuito." neighborhoods={["Santa Paula","Barcelona","Centro","Santo Antônio","Olímpico","Boa Vista","Cerâmica","Fundação","Nova Gerty","Jardim São Caetano"]} showInstallation showCleaning navigate={navigate}>
+  <RegionLayout region="São Caetano do Sul" title="Ar Condicionado em São Caetano do Sul: Instalação Premium" description="Instalação e manutenção de ar condicionado em São Caetano do Sul. Serviço premium para residências, clínicas e empresas. Orçamento pelo WhatsApp." neighborhoods={["Santa Paula","Barcelona","Centro","Santo Antônio","Olímpico","Boa Vista","Cerâmica","Fundação","Nova Gerty","Jardim São Caetano"]} showInstallation showCleaning navigate={navigate}>
     <p>A <strong>New Clima Ar Condicionado</strong> atende toda a cidade de <strong>São Caetano do Sul</strong> com instalação e manutenção de ar condicionado.</p>
     <h2 className="text-2xl font-bold text-primary">Instalação de Ar Condicionado em São Caetano do Sul</h2>
     <p>Atendemos residências e comércios em bairros como <strong>Santa Paula, Barcelona, Olímpico, Boa Vista e Centro</strong>.</p>
     <h2 className="text-2xl font-bold text-primary">Especialistas em Clínicas e Consultórios em São Caetano</h2>
     <p>Realizamos higienização química profunda que elimina 99,9% de fungos e bactérias, garantindo um ambiente seguro para pacientes e colaboradores.</p>
     <h2 className="text-2xl font-bold text-primary">Perguntas Frequentes</h2>
-    <p><strong>Quanto custa instalar ar condicionado em São Caetano do Sul?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia. A visita técnica é gratuita.</p>
+    <p><strong>Quanto custa instalar ar condicionado em São Caetano do Sul?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia.</p>
     <p><strong>Vocês fazem higienização de ar condicionado em São Caetano?</strong><br />Sim. Realizamos higienização completa com bactericida em residências, clínicas e escritórios.</p>
     <p><strong>Atendem apartamentos em São Caetano?</strong><br />Sim, somos especialistas em instalações em condomínios.</p>
   </RegionLayout>
 );
 
 export const DiademaMauaRegion = ({ regionName, navigate }: { regionName: string, navigate: (p: any) => void }) => (
-  <RegionLayout region={regionName} title={`Ar Condicionado em ${regionName}: Instalação e Manutenção`} description={`Instalação e manutenção de ar condicionado em ${regionName}. Técnicos certificados, orçamento gratuito e atendimento rápido para residências e empresas.`} neighborhoods={regionName === 'Diadema' ? ["Centro","Serraria","Taboão","Piraporinha","Canhema","Conceição","Eldorado","Campanário","Inamar","Vila Nogueira"] : ["Centro","Jardim Zaíra","Parque São Vicente","Vila Assis","Guapituba","Vila Vitória","Jardim Oratório","Capuava","Vila Cardoso"]} showInstallation showMaintenance navigate={navigate}>
+  <RegionLayout region={regionName} title={`Ar Condicionado em ${regionName}: Instalação e Manutenção`} description={`Instalação e manutenção de ar condicionado em ${regionName}. Técnicos certificados, orçamento pelo WhatsApp e atendimento rápido para residências e empresas.`} neighborhoods={regionName === 'Diadema' ? ["Centro","Serraria","Taboão","Piraporinha","Canhema","Conceição","Eldorado","Campanário","Inamar","Vila Nogueira"] : ["Centro","Jardim Zaíra","Parque São Vicente","Vila Assis","Guapituba","Vila Vitória","Jardim Oratório","Capuava","Vila Cardoso"]} showInstallation showMaintenance navigate={navigate}>
     <p>A <strong>New Clima Ar Condicionado</strong> atende residências e empresas em <strong>{regionName}</strong> com instalação, manutenção e limpeza de ar condicionado.</p>
     <h2 className="text-2xl font-bold text-primary">Instalação de Ar Condicionado em {regionName}</h2>
     <p>Instalamos sistemas Split, Multi Split e Cassete em {regionName} com infraestrutura completa, acabamento impecável e obra limpa.</p>
     <h2 className="text-2xl font-bold text-primary">Manutenção Preventiva e Corretiva em {regionName}</h2>
     <p>Oferecemos manutenção preventiva semestral para residências e contratos de PMOC para empresas em {regionName}.</p>
     <h2 className="text-2xl font-bold text-primary">Perguntas Frequentes</h2>
-    <p><strong>Quanto custa instalar ar condicionado em {regionName}?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia. A visita técnica é gratuita.</p>
+    <p><strong>Quanto custa instalar ar condicionado em {regionName}?</strong><br />O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia.</p>
     <p><strong>Vocês fazem manutenção de ar condicionado em {regionName}?</strong><br />Sim. Realizamos manutenção preventiva, corretiva e limpeza profissional de todas as marcas.</p>
     <p><strong>Qual o prazo de atendimento em {regionName}?</strong><br />Respondemos em até 2 horas no WhatsApp, em horário comercial. Para emergências, atendemos em até 4 horas.</p>
   </RegionLayout>

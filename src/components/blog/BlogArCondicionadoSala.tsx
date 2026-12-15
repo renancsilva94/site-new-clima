@@ -67,7 +67,7 @@ export const BlogArCondicionadoSala = () => (
     <p>Salas integradas com cozinha (open concept) têm carga térmica muito maior — o fogão e eletrodomésticos geram calor constantemente. Nesses casos, acrescente 20% a 30% nos BTUs calculados e considere posicionar o ar condicionado na parte da sala, longe da cozinha.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale o ar condicionado ideal para sua sala em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Calculamos o BTU certo · Indicamos o modelo ideal · Visita gratuita · Garantia de 1 ano</p>
+      <p className="text-slate-600 text-sm mb-4">Calculamos o BTU certo · Indicamos o modelo ideal · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20instalar%20ar%20condicionado%20na%20minha%20sala%20em%20SP." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Solicitar Instalação</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
