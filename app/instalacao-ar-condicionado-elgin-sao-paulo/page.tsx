@@ -2,27 +2,22 @@ import { Metadata } from 'next'
 import App from '@/src/App'
 
 export const metadata: Metadata = {
-  title: 'Instalação de Ar Condicionado Elgin em São Paulo | New Clima',
-  description: 'Instalação e manutenção de ar condicionado Elgin em SP e ABC. (11) 96346-2516.',
+  title: 'Assistência Técnica Autorizada Elgin em São Paulo | Instalação com Garantia',
+  description: 'Instalação de ar-condicionado Elgin em SP por Assistência Técnica Autorizada Elgin. Mantenha a garantia de 3 anos e 10 no compressor, com CTI preenchido. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/instalacao-ar-condicionado-elgin-sao-paulo',
   },
   openGraph: {
-    title: 'Instalação de Ar Condicionado Elgin em São Paulo | New Clima',
-    description: 'Instalação e manutenção de ar condicionado Elgin em SP e ABC. (11) 96346-2516.',
+    title: 'Assistência Técnica Autorizada Elgin em São Paulo | Instalação com Garantia',
+    description: 'Instalação de ar-condicionado Elgin em SP por Assistência Técnica Autorizada Elgin. Mantenha a garantia de 3 anos e 10 no compressor, com CTI preenchido. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/instalacao-ar-condicionado-elgin-sao-paulo',
     type: 'website',
-    images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],
+    images: [{ url: 'https://www.newclimaar.com.br/certificado-elgin-new-clima.webp' }],
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
 }
 
