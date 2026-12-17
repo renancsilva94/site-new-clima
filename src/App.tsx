@@ -1072,7 +1072,7 @@ export default function App({ pathname: initialPathname = '/' }: { pathname?: st
 
             {/* Bottom bar */}
             <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-blue-100/40">
-              <p>© 2026 New Clima Ar Condicionado. Todos os direitos reservados.</p>
+              <p>© {new Date().getFullYear()} New Clima Ar Condicionado — CNPJ 31.925.573/0001-50. Todos os direitos reservados.</p>
               <div className="flex gap-6">
                 <a href="#" className="hover:text-white transition-colors">Política de Privacidade</a>
                 <Link href={pageToPath('mapa-site')} className="hover:text-white transition-colors">Mapa do Site</Link>
