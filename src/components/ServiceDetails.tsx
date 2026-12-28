@@ -235,7 +235,7 @@ export const FaqSection = () => {
     { question: "A instalação inclui o acabamento de parede e forro?", answer: "Fazemos o acabamento simples nas passagens da tubulação e deixamos o local limpo. Fechamento de gesso e pintura não estão incluídos. Se a obra precisar disso, avisamos na visita técnica." },
     { question: "Vocês instalam sistemas VRF para empresas?", answer: "Sim, somos especialistas em sistemas VRF e Mini VRF para residências de alto padrão e edifícios corporativos, oferecendo projetos completos e máxima eficiência energética." },
     { question: "Qual a garantia da instalação de ar condicionado?", answer: "Oferecemos 1 ano de garantia em toda a nossa mão de obra de instalação, além da garantia de fábrica dos equipamentos que instalamos." },
-    { question: "Preciso preparar algo antes da instalação?", answer: "Nossa equipe realiza uma consulta técnica prévia para avaliar a rede elétrica e drenagem. Se houver necessidade de adequações, orientamos ou executamos conforme o projeto aprovado." }
+    { question: "Preciso preparar algo antes da instalação?", answer: "Sim. O ponto elétrico 220 V com disjuntor precisa estar pronto e fica a cargo do cliente. Nós orientamos sobre o que o aparelho exige. No orçamento, mão de obra e materiais (tubulação de cobre, isolamento, cabos, dreno e suporte) são cobrados e aparecem separados. O aparelho não está incluso." }
   ];
   return (
     <section className="py-16 bg-slate-50">
