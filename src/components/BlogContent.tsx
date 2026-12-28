@@ -130,6 +130,7 @@ export const BlogApartamento = () => (
         </tbody>
       </table>
     </div>
+    <p className="text-sm text-slate-500 italic">* Mão de obra e materiais são cobrados e aparecem separados no orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale com quem conhece os condomínios de SP</h3>
       <p className="text-slate-600 text-sm mb-4">Obra limpa · Aprovada pelo síndico · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
@@ -297,12 +298,12 @@ export const BlogRoundCassette = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Capacidades disponíveis no Brasil</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
-        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Capacidade</th><th className="p-3 text-left border border-primary">Área recomendada</th><th className="p-3 text-left border border-primary">Faixa de preço (equipamento)</th></tr></thead>
+        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Capacidade</th><th className="p-3 text-left border border-primary">Área recomendada</th><th className="p-3 text-left border border-primary">Preço do equipamento</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">18.000 BTUs</td><td className="p-3 border border-slate-200">Até 25m²</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 4.500 a R$ 6.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200">Até 35m²</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 5.500 a R$ 7.500</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">36.000 BTUs</td><td className="p-3 border border-slate-200">Até 50m²</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 7.000 a R$ 10.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">48.000 BTUs</td><td className="p-3 border border-slate-200">Até 70m²</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 9.000 a R$ 13.000</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">18.000 BTUs</td><td className="p-3 border border-slate-200">Até 25m²</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200">Até 35m²</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">36.000 BTUs</td><td className="p-3 border border-slate-200">Até 50m²</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">48.000 BTUs</td><td className="p-3 border border-slate-200">Até 70m²</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
         </tbody>
       </table>
     </div>
@@ -484,7 +485,7 @@ export const BlogConvencionalInverter = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Critério</th><th className="p-3 text-left border border-primary">Convencional</th><th className="p-3 text-left border border-primary">Inverter</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Preço do equipamento</td><td className="p-3 border border-slate-200 font-bold text-success">Menor (R$ 800-1.500)</td><td className="p-3 border border-slate-200">Maior (R$ 1.400-3.000)</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Preço do equipamento</td><td className="p-3 border border-slate-200 font-bold text-success">Menor</td><td className="p-3 border border-slate-200">Maior</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Consumo de energia</td><td className="p-3 border border-slate-200 font-bold text-red-600">Alto</td><td className="p-3 border border-slate-200 font-bold text-success">30-60% menor</td></tr>
           <tr className="bg-white"><td className="p-3 border border-slate-200">Velocidade de resfriamento</td><td className="p-3 border border-slate-200">Normal</td><td className="p-3 border border-slate-200 font-bold text-success">Mais rápido</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Controle de temperatura</td><td className="p-3 border border-slate-200">Variação ±2°C</td><td className="p-3 border border-slate-200 font-bold text-success">Preciso (±0,5°C)</td></tr>
@@ -940,18 +941,15 @@ export const BlogCustoInstalacao = () => (
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* O valor é definido em orçamento, conforme o equipamento e as condições do local. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso a instalação custa mais do que a de um split comum. O equipamento não está incluso.</p>
+    <p className="text-sm text-slate-500 italic">* O valor é definido em orçamento, conforme o equipamento e as condições do local. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso a instalação custa mais do que a de um split comum. Mão de obra e materiais são cobrados e aparecem separados no orçamento. O equipamento não está incluso.</p>
 
-    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que está incluso no preço de instalação?</h2>
+    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que entra no orçamento de instalação?</h2>
 
-    <p>Um orçamento de instalação completo em SP deve incluir:</p>
+    <p>O orçamento tem duas partes, cobradas e discriminadas separadamente. Quando alguém anuncia só a mão de obra, o material ainda será somado.</p>
     <ul className="list-disc pl-6 space-y-2 my-4">
-      <li>Fixação da unidade evaporadora (interna) e condensadora (externa)</li>
-      <li>Interligação elétrica e de refrigeração entre as unidades</li>
-      <li>Tubulação de cobre e drenagem do condensado</li>
-      <li>Vácuo e carga de gás refrigerante (quando necessário)</li>
-      <li>Teste de funcionamento e configuração do controle remoto</li>
-      <li>Limpeza do ambiente ao término da obra</li>
+      <li><strong>Mão de obra:</strong> fixação das unidades interna e externa, interligação entre elas, vácuo, testes de funcionamento e limpeza do local ao final</li>
+      <li><strong>Materiais:</strong> tubulação de cobre, isolamento térmico, cabos, dreno, suporte da condensadora e gás complementar, quando necessário</li>
+      <li><strong>Não estão inclusos:</strong> o aparelho e o ponto elétrico 220 V com disjuntor, que ficam a cargo do cliente</li>
     </ul>
 
     <p><strong>Atenção:</strong> infraestrutura embutida (passar tubulação dentro da parede), suporte reforçado para condensadora em fachada e instalação em altura acima de 3 metros podem gerar cobranças adicionais — peça sempre orçamento detalhado antes.</p>
@@ -1003,7 +1001,7 @@ export const BlogCustoInstalacao = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes sobre instalação em SP</h2>
 
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">A instalação inclui o equipamento?</h3>
-    <p>Não. Os preços acima são apenas de mão de obra. O equipamento (unidade interna + externa) é comprado separadamente e os preços variam conforme marca e capacidade.</p>
+    <p>Não. O orçamento de instalação cobre mão de obra e materiais de instalação, em itens separados. O equipamento (unidade interna + externa) é comprado separadamente e os preços variam conforme marca e capacidade.</p>
 
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Quanto tempo leva a instalação?</h3>
     <p>Uma instalação padrão de split simples leva entre 2 e 4 horas. Multi Split com 3 ou mais unidades pode levar um dia inteiro. Instalações com infraestrutura embutida podem levar 2 dias.</p>
@@ -1012,7 +1010,7 @@ export const BlogCustoInstalacao = () => (
     <p>A New Clima oferece garantia de 1 ano na instalação, com certificado por escrito. Problemas relacionados à instalação — vazamento de gás, queda de unidade, mal contato elétrico — são resolvidos sem custo adicional dentro do período de garantia.</p>
 
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Preciso de ponto elétrico dedicado?</h3>
-    <p>Sim. Todo ar condicionado precisa de um circuito elétrico exclusivo com disjuntor dimensionado para a carga do equipamento. Se o imóvel não tiver, é necessário instalar — o que pode ser feito pela nossa equipe no mesmo dia.</p>
+    <p>Sim. Todo ar condicionado precisa de um circuito elétrico exclusivo com disjuntor dimensionado para a carga do equipamento. Se o imóvel não tiver, é preciso providenciar com um eletricista antes da instalação. Esse serviço fica a cargo do cliente.</p>
 
   </BlogPostLayout>
 );
@@ -1046,15 +1044,15 @@ export const BlogQualAC = () => (
       <li><strong>Filtros antibacterianos:</strong> importante para quem tem alergias ou crianças pequenas</li>
       <li><strong>Assistência técnica na sua região:</strong> verifique se há autorizada próxima em SP</li>
     </ul>
-    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Faixa de preço dos modelos mais vendidos em SP (2026)</h2>
+    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Modelos mais vendidos em SP (2026)</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
-        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Tipo</th><th className="p-3 text-left border border-primary">BTUs</th><th className="p-3 text-left border border-primary">Faixa de preço (equipamento)</th></tr></thead>
+        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Tipo</th><th className="p-3 text-left border border-primary">BTUs</th><th className="p-3 text-left border border-primary">Preço do equipamento</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Inverter entrada</td><td className="p-3 border border-slate-200">9.000</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 1.400 a R$ 2.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Inverter intermediário</td><td className="p-3 border border-slate-200">12.000</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 1.800 a R$ 2.800</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Inverter premium</td><td className="p-3 border border-slate-200">18.000</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 2.500 a R$ 4.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 2x12.000</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 4.500 a R$ 7.000</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Inverter entrada</td><td className="p-3 border border-slate-200">9.000</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Inverter intermediário</td><td className="p-3 border border-slate-200">12.000</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Inverter premium</td><td className="p-3 border border-slate-200">18.000</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 2x12.000</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
         </tbody>
       </table>
     </div>
@@ -2066,11 +2064,11 @@ export const BlogEscritorioSP = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Quanto custa para escritório em SP?</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
-        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Porte do escritório</th><th className="p-3 text-left border border-primary">Sistema indicado</th><th className="p-3 text-left border border-primary">Investimento estimado</th></tr></thead>
+        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Porte do escritório</th><th className="p-3 text-left border border-primary">Sistema indicado</th><th className="p-3 text-left border border-primary">Investimento</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Sala individual (até 25m²)</td><td className="p-3 border border-slate-200">Split 12.000-18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 2.000 a R$ 4.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Escritório médio (50-150m²)</td><td className="p-3 border border-slate-200">Multi Split ou Cassete</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 8.000 a R$ 20.000</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Open space (150-300m²)</td><td className="p-3 border border-slate-200">Mini VRF + Cassetes</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 20.000 a R$ 50.000</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Sala individual (até 25m²)</td><td className="p-3 border border-slate-200">Split 12.000-18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Escritório médio (50-150m²)</td><td className="p-3 border border-slate-200">Multi Split ou Cassete</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Open space (150-300m²)</td><td className="p-3 border border-slate-200">Mini VRF + Cassetes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
         </tbody>
       </table>
     </div>

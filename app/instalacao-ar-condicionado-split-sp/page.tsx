@@ -3,13 +3,13 @@ import App from '@/src/App'
 
 export const metadata: Metadata = {
   title: 'Instalação de Ar Condicionado Split em São Paulo | New Clima',
-  description: 'Instalação de split em SP com obra limpa, infraestrutura completa e garantia de 1 ano. (11) 96346-2516.',
+  description: 'Instalação de split em SP com obra limpa, orçamento por escrito e garantia de 1 ano. (11) 96346-2516.',
   alternates: {
     canonical: 'https://www.newclimaar.com.br/instalacao-ar-condicionado-split-sp',
   },
   openGraph: {
     title: 'Instalação de Ar Condicionado Split em São Paulo | New Clima',
-    description: 'Instalação de split em SP com obra limpa, infraestrutura completa e garantia de 1 ano. (11) 96346-2516.',
+    description: 'Instalação de split em SP com obra limpa, orçamento por escrito e garantia de 1 ano. (11) 96346-2516.',
     url: 'https://www.newclimaar.com.br/instalacao-ar-condicionado-split-sp',
     type: 'website',
     images: [{ url: 'https://www.newclimaar.com.br/images/logo-new-clima.png' }],

@@ -681,7 +681,7 @@ export const SplitMultiSplit = () => (
       <h3 className="text-xl font-bold text-primary">Vantagens do Sistema Multi Split em São Paulo</h3>
       <p>O sistema Multi Split é ideal para climatizar vários ambientes utilizando apenas uma unidade condensadora externa. É a escolha perfeita para apartamentos com varandas técnicas limitadas.</p>
       <ul className="space-y-2">
-        <li className="flex gap-2"><strong>✓ Instalação Técnica:</strong> Executamos a infraestrutura completa, seja embutida ou aparente.</li>
+        <li className="flex gap-2"><strong>✓ Instalação Técnica:</strong> Executamos a tubulação embutida ou aparente, com materiais discriminados no orçamento.</li>
         <li className="flex gap-2"><strong>✓ Economia de Energia:</strong> Foco em sistemas Inverter para menor consumo de eletricidade.</li>
         <li className="flex gap-2"><strong>✓ Estética Preservada:</strong> Menos unidades externas, mantendo a harmonia da fachada.</li>
       </ul>

@@ -125,7 +125,7 @@ const faqSchemas: Record<string, object> = {
     mainEntity: [
       { '@type': 'Question', name: 'Quanto tempo leva uma instalação de ar condicionado?', acceptedAnswer: { '@type': 'Answer', text: 'Uma instalação padrão de split hi-wall leva em média de 3 a 5 horas. Sistemas Multi Split podem levar de 1 a 2 dias dependendo da complexidade.' } },
       { '@type': 'Question', name: 'Qual a garantia da instalação de ar condicionado?', acceptedAnswer: { '@type': 'Answer', text: 'Oferecemos 1 ano de garantia em toda a nossa mão de obra de instalação, além da garantia de fábrica dos equipamentos.' } },
-      { '@type': 'Question', name: 'Quanto custa instalar ar condicionado em São Paulo?', acceptedAnswer: { '@type': 'Answer', text: 'O valor da instalação depende do modelo e da infraestrutura do local: mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia. O valor varia conforme a complexidade da infraestrutura.' } },
+      { '@type': 'Question', name: 'Quanto custa instalar ar condicionado em São Paulo?', acceptedAnswer: { '@type': 'Answer', text: 'O valor da instalação depende do modelo do aparelho, do número de ambientes, da distância entre as unidades e do acesso ao local. Mão de obra e materiais (tubulação de cobre, isolamento, cabos, dreno e suporte) são cobrados e aparecem separados no orçamento. O aparelho não está incluso. Mande uma foto pelo WhatsApp e receba o orçamento no mesmo dia.' } },
     ],
   },
   '/manutencao-preventiva-ar-condicionado-sp': {
