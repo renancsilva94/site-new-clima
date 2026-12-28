@@ -123,10 +123,10 @@ export const BlogApartamento = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Tipo</th><th className="p-3 text-left border border-primary">Custo de instalação</th><th className="p-3 text-left border border-primary">Observação</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 350 a R$ 700</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split com infra embutida</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 600 a R$ 1.200</td><td className="p-3 border border-slate-200">Tubulação dentro da parede</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 900 a R$ 1.800</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 1.400 a R$ 2.500</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split com infra embutida</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Tubulação dentro da parede</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
         </tbody>
       </table>
     </div>
@@ -914,11 +914,11 @@ export const BlogCustoPMOC = () => (
 export const BlogCustoInstalacao = () => (
   <BlogPostLayout tag="Preços" title="Quanto Custa Instalar Ar Condicionado em São Paulo em 2026?" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
 
-    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. O custo de instalação em SP varia entre <strong>R$ 350 e R$ 2.500</strong>, dependendo do tipo de equipamento, da complexidade da obra e do bairro.</p>
+    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. O custo de instalação em SP <strong>varia de obra para obra</strong>, conforme o tipo de equipamento, a quantidade de ambientes, a distância entre as unidades e a dificuldade de acesso.</p>
 
-    <p>Neste guia completo, mostramos os preços reais praticados em São Paulo em 2026, o que está incluso em cada orçamento e como evitar cobranças extras.</p>
+    <p>Neste guia completo, mostramos o que define o preço em São Paulo em 2026, o que está incluso em cada orçamento e como evitar cobranças extras.</p>
 
-    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Tabela de preços de instalação de ar condicionado em SP (2026)</h2>
+    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Preço de instalação por tipo de equipamento em SP (2026)</h2>
 
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
@@ -930,17 +930,17 @@ export const BlogCustoInstalacao = () => (
           </tr>
         </thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 350 a R$ 500</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 a 18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 400 a R$ 700</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 500 a R$ 900</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 900 a R$ 1.600</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 a 4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 1.400 a R$ 2.500</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">18.000 a 36.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 800 a R$ 1.800</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 a 18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 a 4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">18.000 a 36.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
         </tbody>
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* Valores de mão de obra em São Paulo em 2026. Não incluem o equipamento. Podem variar conforme complexidade da obra.</p>
+    <p className="text-sm text-slate-500 italic">* O valor é definido em orçamento, conforme o equipamento e as condições do local. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso a instalação custa mais do que a de um split comum. O equipamento não está incluso.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que está incluso no preço de instalação?</h2>
 
@@ -1142,7 +1142,7 @@ export const BlogSplitMultiSplitApartamento = () => (
 
     <p>Nesses casos, o Multi Split é a solução mais indicada — uma única condensadora na varanda técnica ou área de serviço atende todos os cômodos sem impactar a fachada.</p>
 
-    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Preços comparativos em São Paulo (2026)</h2>
+    <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Split ou Multi Split: comparativo de custo em São Paulo (2026)</h2>
 
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
@@ -1154,10 +1154,10 @@ export const BlogSplitMultiSplitApartamento = () => (
           </tr>
         </thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">2 Splits individuais 12.000 BTUs</td><td className="p-3 border border-slate-200">2</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 4.000 a R$ 6.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 2x12.000 BTUs</td><td className="p-3 border border-slate-200">2</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 5.500 a R$ 8.000</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">3 Splits individuais</td><td className="p-3 border border-slate-200">3</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 6.000 a R$ 9.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3x12.000 BTUs</td><td className="p-3 border border-slate-200">3</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 7.500 a R$ 11.000</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">2 Splits individuais 12.000 BTUs</td><td className="p-3 border border-slate-200">2</td><td className="p-3 border border-slate-200 font-bold text-primary">Menor</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 2x12.000 BTUs</td><td className="p-3 border border-slate-200">2</td><td className="p-3 border border-slate-200 font-bold text-primary">Maior</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">3 Splits individuais</td><td className="p-3 border border-slate-200">3</td><td className="p-3 border border-slate-200 font-bold text-primary">Menor</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3x12.000 BTUs</td><td className="p-3 border border-slate-200">3</td><td className="p-3 border border-slate-200 font-bold text-primary">Maior</td></tr>
         </tbody>
       </table>
     </div>
@@ -1885,7 +1885,7 @@ export const BlogLimpezaSP = () => (
           <tr className="bg-white"><td className="p-3 border border-slate-200">Limpeza de filtros (usuário)</td><td className="p-3 border border-slate-200 font-bold text-success">Gratuito</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Higienização profissional</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 500 a R$ 550</td></tr>
           <tr className="bg-white"><td className="p-3 border border-slate-200">Manutenção preventiva completa</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 180 a R$ 350</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Higienização para clínicas (ANVISA)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 200 a R$ 400</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Higienização para clínicas (ANVISA)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 550 a R$ 700</td></tr>
         </tbody>
       </table>
     </div>

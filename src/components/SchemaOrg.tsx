@@ -70,12 +70,6 @@ const serviceSchemas: Record<string, object> = {
     provider: { '@id': `${BASE_URL}/#business` },
     areaServed: { '@type': 'City', name: 'São Paulo' },
     url: `${BASE_URL}/instalacao-ar-condicionado-split-sao-paulo`,
-    offers: {
-      '@type': 'Offer',
-      price: '350',
-      priceCurrency: 'BRL',
-      priceSpecification: { '@type': 'PriceSpecification', minPrice: '350', maxPrice: '900', priceCurrency: 'BRL' },
-    },
   },
   '/ar-condicionado-comercial-sao-paulo': {
     '@context': 'https://schema.org',
