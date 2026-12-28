@@ -28,11 +28,11 @@ LG, Samsung, Daikin, Midea, Fujitsu, Electrolux, Carrier, York, Trane, Hitachi, 
 
 ## Serviços
 
-- [Instalação de Ar Condicionado em SP](https://www.newclimaar.com.br/instalacao-ar-condicionado-split-sao-paulo) — split, multi-split e VRF em residências, apartamentos e empresas. Valor sob orçamento.
-- [Manutenção de Ar Condicionado em SP](https://www.newclimaar.com.br/manutencao-ar-condicionado-sp) — preventiva e corretiva, todas as marcas. A partir de R$ 180.
+- [Instalação de Ar Condicionado em SP](https://www.newclimaar.com.br/instalacao-ar-condicionado-split-sao-paulo) — split, multi-split e VRF em residências, apartamentos e empresas. Split a partir de R$ 1.600 e multi-split de 2 ambientes a partir de R$ 4.200, com mão de obra e materiais, sem o aparelho.
+- [Manutenção de Ar Condicionado em SP](https://www.newclimaar.com.br/manutencao-ar-condicionado-sp) — preventiva e corretiva, todas as marcas. Preventiva a partir de R$ 390 por aparelho.
 - [Limpeza e Higienização de Ar Condicionado](https://www.newclimaar.com.br/limpeza-ar-condicionado-sp) — higienização profunda com bactericida certificado. A partir de R$ 500.
 - [Conserto de Ar Condicionado em SP](https://www.newclimaar.com.br/conserto-ar-condicionado-sp) — diagnóstico preciso, conserto no mesmo dia na maioria dos casos.
-- [PMOC — Plano de Manutenção Obrigatório](https://www.newclimaar.com.br/pmoc-sao-paulo) — para empresas, clínicas e condomínios. A partir de R$ 350/mês.
+- [PMOC — Plano de Manutenção Obrigatório](https://www.newclimaar.com.br/pmoc-sao-paulo) — para empresas, clínicas e condomínios. A partir de R$ 900/mês (até 5 equipamentos).
 - [Instalação em Apartamento](https://www.newclimaar.com.br/ar-condicionado-apartamento-sp) — obra limpa, aprovada pelo síndico.
 - [Ar Condicionado para Empresas](https://www.newclimaar.com.br/ar-condicionado-comercial-sp) — multi-split, VRF, cassete e PMOC.
 - [Instalação de Sistema VRF](https://www.newclimaar.com.br/instalacao-vrf-mini-vrf-sao-paulo) — para empresas, hospitais e condomínios.
@@ -40,12 +40,23 @@ LG, Samsung, Daikin, Midea, Fujitsu, Electrolux, Carrier, York, Trane, Hitachi, 
 
 ## Preços de referência (São Paulo, 2026)
 
-- Instalação (split, multi-split, cassete, piso-teto e VRF): sob orçamento, conforme equipamento, número de ambientes e condições do local. Mão de obra e materiais são cobrados separadamente; o aparelho e o ponto elétrico 220 V não estão inclusos
-- Manutenção preventiva residencial: R$ 180 a R$ 300
+Valores de instalação já com mão de obra e materiais, para instalação simples. O aparelho e o ponto elétrico 220 V não estão inclusos. O valor final é confirmado em orçamento.
+
+- Instalação split 9.000 e 12.000 BTUs: a partir de R$ 1.600
+- Instalação split 18.000 BTUs: a partir de R$ 2.000
+- Instalação split 24.000 BTUs: a partir de R$ 2.800
+- Instalação multi-split 2 ambientes: a partir de R$ 4.200
+- Instalação multi-split 3 ambientes: a partir de R$ 7.200
+- Instalação multi-split 4 ambientes: a partir de R$ 12.000
+- Instalação cassete ou piso-teto de 55.000 a 60.000 BTUs: a partir de R$ 4.800
+- Outros sistemas: sob orçamento
+- Manutenção preventiva residencial: a partir de R$ 390 por aparelho
 - Limpeza e higienização de split até 18.000 BTUs: R$ 500 (1 unidade); R$ 400 por unidade a partir de 3 equipamentos
-- Recarga de gás: R$ 200 a R$ 400
-- PMOC (até 5 equipamentos): R$ 350 a R$ 700/mês
-- PMOC (6 a 20 equipamentos): R$ 700 a R$ 2.000/mês
+- Recarga de gás (split 9.000 a 12.000 BTUs): a partir de R$ 450
+- Troca de placa eletrônica: a partir de R$ 830
+- Troca de compressor: a partir de R$ 3.000
+- PMOC (até 5 equipamentos): a partir de R$ 900/mês
+- PMOC (6 a 20 equipamentos): a partir de R$ 1.100/mês
 
 ## Atendimento por zona em São Paulo
 
@@ -90,7 +101,7 @@ Bela Vista, Liberdade, Paraíso, Consolação, República, Santa Cecília, Higie
 A New Clima Ar Condicionado tem sede na R. Santa Cruz, 2187 — no coração de Vila Mariana. Atende o bairro desde 2018 com instalação, manutenção e limpeza.
 
 **Quanto custa instalar ar condicionado em São Paulo?**
-O valor é definido em orçamento, conforme o tipo de equipamento, o número de ambientes, a distância entre as unidades e o acesso ao local. Multi-split custa mais do que split comum, porque cada ambiente tem sua própria unidade interna e tubulação. Mão de obra e materiais são cobrados separadamente, e o aparelho não está incluso.
+A instalação de split começa em R$ 1.600 e a de multi-split de 2 ambientes em R$ 4.200, com mão de obra e materiais. O valor final é definido em orçamento, conforme o tipo de equipamento, o número de ambientes, a distância entre as unidades e o acesso ao local. Multi-split custa mais do que split comum, porque cada ambiente tem sua própria unidade interna e tubulação. O aparelho não está incluso.
 
 **Quais marcas de ar condicionado a New Clima instala em SP?**
 A New Clima instala e faz manutenção em todas as marcas: LG, Samsung, Daikin, Midea, Fujitsu, Electrolux, Carrier, Springer e demais marcas disponíveis no mercado brasileiro.
@@ -108,7 +119,7 @@ A New Clima responde em até 2 horas pelo WhatsApp e agenda a visita conforme a 
 Sim. A New Clima atende Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Mauá com os mesmos padrões de qualidade da capital.
 
 **Quanto custa a manutenção de ar condicionado em SP?**
-A manutenção preventiva residencial em São Paulo começa a partir de R$ 180. Inclui limpeza de filtros, verificação de gás, desentupimento do dreno e revisão elétrica. Garantia de 90 dias.
+A manutenção preventiva residencial em São Paulo começa a partir de R$ 390 por aparelho. Inclui limpeza de filtros, verificação de gás, desentupimento do dreno e revisão elétrica. Garantia de 90 dias.
 
 **Ar condicionado com mau cheiro tem solução?**
 Sim. O mau cheiro é causado por fungos e bactérias acumulados no evaporador. A higienização profissional com bactericida certificado resolve o problema. A New Clima realiza esse serviço em São Paulo a partir de R$ 500.

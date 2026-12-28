@@ -123,14 +123,14 @@ export const BlogApartamento = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Tipo</th><th className="p-3 text-left border border-primary">Custo de instalação</th><th className="p-3 text-left border border-primary">Observação</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split com infra embutida</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Tubulação dentro da parede</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.200</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 7.200</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
         </tbody>
       </table>
     </div>
-    <p className="text-sm text-slate-500 italic">* Mão de obra e materiais são cobrados e aparecem separados no orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos.</p>
+    <p className="text-sm text-slate-500 italic">* Valores iniciais da New Clima em 2026, já com mão de obra e materiais, para instalação simples, com pouca distância entre as unidades. Tubulação longa ou embutida, altura e difícil acesso aumentam o valor, que é confirmado em orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale com quem conhece os condomínios de SP</h3>
       <p className="text-slate-600 text-sm mb-4">Obra limpa · Aprovada pelo síndico · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
@@ -253,8 +253,8 @@ export const BlogPMOC = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Quanto custa elaborar o PMOC em SP?</h2>
     <p>O custo varia conforme o número de equipamentos e se inclui apenas a elaboração do documento ou também a execução das manutenções:</p>
     <ul className="list-disc pl-6 space-y-2 my-4">
-      <li>Elaboração do documento (sem execução): R$ 500 a R$ 1.500 (taxa única)</li>
-      <li>Contrato completo (documento + manutenções): R$ 350 a R$ 4.500/mês</li>
+      <li>Elaboração do documento (sem execução): sob orçamento</li>
+      <li>Contrato completo (documento + manutenções): a partir de R$ 900/mês</li>
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Precisa de PMOC para sua empresa em SP?</h3>
@@ -721,9 +721,9 @@ export const BlogPMOCCondominio = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Porte do condomínio</th><th className="p-3 text-left border border-primary">Equipamentos</th><th className="p-3 text-left border border-primary">Custo mensal</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Pequeno (academia + lobby)</td><td className="p-3 border border-slate-200">3 a 8 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 400 a R$ 800/mês</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Médio (academia + salão + coworking)</td><td className="p-3 border border-slate-200">8 a 20 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 800 a R$ 1.800/mês</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Grande (múltiplas áreas comuns)</td><td className="p-3 border border-slate-200">Acima de 20 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.800/mês</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Pequeno (academia + lobby)</td><td className="p-3 border border-slate-200">3 a 8 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 900/mês</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Médio (academia + salão + coworking)</td><td className="p-3 border border-slate-200">8 a 20 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.400/mês</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Grande (múltiplas áreas comuns)</td><td className="p-3 border border-slate-200">Acima de 20 equipamentos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 3.800/mês</td></tr>
         </tbody>
       </table>
     </div>
@@ -747,7 +747,7 @@ export const BlogCustoPMOC = () => (
 
     <p>Se você é responsável por uma empresa, condomínio ou clínica em São Paulo com sistema de ar condicionado, provavelmente já ouviu falar do PMOC — o Plano de Manutenção, Operação e Controle exigido pela Lei 13.589/18. A dúvida mais comum é: <strong>quanto custa o PMOC em São Paulo?</strong></p>
 
-    <p>A resposta direta: o custo do PMOC em São Paulo varia entre <strong>R$ 350 e R$ 4.500 por mês</strong>, dependendo do número de equipamentos, da frequência das visitas e do porte do estabelecimento. Neste artigo, explicamos tudo que está incluso, quais são as multas por irregularidade e como contratar o serviço correto.</p>
+    <p>A resposta direta: o contrato de PMOC em São Paulo começa em <strong>R$ 900 por mês</strong> para até 5 equipamentos, dependendo do número de equipamentos, da frequência das visitas e do porte do estabelecimento. Neste artigo, explicamos tudo que está incluso, quais são as multas por irregularidade e como contratar o serviço correto.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que é o PMOC e quem é obrigado a ter?</h2>
 
@@ -784,32 +784,32 @@ export const BlogCustoPMOC = () => (
           <tr className="bg-white">
             <td className="p-3 border border-slate-200 font-medium">Pequeno porte</td>
             <td className="p-3 border border-slate-200">Até 5 equipamentos</td>
-            <td className="p-3 border border-slate-200">Semestral</td>
-            <td className="p-3 border border-slate-200 font-bold text-primary">R$ 350 a R$ 700/mês</td>
+            <td className="p-3 border border-slate-200">Mensal</td>
+            <td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 900/mês</td>
           </tr>
           <tr className="bg-slate-50">
             <td className="p-3 border border-slate-200 font-medium">Médio porte</td>
             <td className="p-3 border border-slate-200">6 a 20 equipamentos</td>
-            <td className="p-3 border border-slate-200">Trimestral</td>
-            <td className="p-3 border border-slate-200 font-bold text-primary">R$ 700 a R$ 2.000/mês</td>
+            <td className="p-3 border border-slate-200">Mensal</td>
+            <td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.100/mês</td>
           </tr>
           <tr className="bg-white">
             <td className="p-3 border border-slate-200 font-medium">Grande porte</td>
             <td className="p-3 border border-slate-200">21 a 50 equipamentos</td>
             <td className="p-3 border border-slate-200">Mensal</td>
-            <td className="p-3 border border-slate-200 font-bold text-primary">R$ 2.000 a R$ 4.500/mês</td>
+            <td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 3.800/mês</td>
           </tr>
           <tr className="bg-slate-50">
             <td className="p-3 border border-slate-200 font-medium">Corporativo</td>
             <td className="p-3 border border-slate-200">Acima de 50 equipamentos</td>
             <td className="p-3 border border-slate-200">Mensal</td>
-            <td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.500/mês</td>
+            <td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td>
           </tr>
           <tr className="bg-white">
             <td className="p-3 border border-slate-200 font-medium">Elaboração do documento</td>
             <td className="p-3 border border-slate-200">Qualquer porte</td>
             <td className="p-3 border border-slate-200">Taxa única</td>
-            <td className="p-3 border border-slate-200 font-bold text-primary">R$ 500 a R$ 1.500 (único)</td>
+            <td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td>
           </tr>
         </tbody>
       </table>
@@ -847,10 +847,10 @@ export const BlogCustoPMOC = () => (
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Vale a pena contratar o PMOC? Análise de custo-benefício</h2>
 
-    <p>A conta é simples. Um contrato de PMOC para uma empresa de médio porte em São Paulo custa em média <strong>R$ 1.200/mês</strong>. Sem o PMOC, os riscos são:</p>
+    <p>A conta é simples. Um contrato de PMOC começa em <strong>R$ 900/mês</strong> para até 5 equipamentos. Sem o PMOC, os riscos são:</p>
 
     <ul className="list-disc pl-6 space-y-2 my-4">
-      <li>Multa mínima de R$ 2.000 — já paga 1,5 mês de contrato</li>
+      <li>Multa mínima de R$ 2.000 — equivale a mais de 2 meses de um contrato inicial</li>
       <li>Equipamentos sem manutenção consomem até 30% mais energia</li>
       <li>Aparelhos sem preventiva quebram com muito mais frequência — conserto emergencial custa 3x mais</li>
       <li>Interdição do estabelecimento por um dia pode custar dezenas de milhares em faturamento perdido</li>
@@ -915,7 +915,7 @@ export const BlogCustoPMOC = () => (
 export const BlogCustoInstalacao = () => (
   <BlogPostLayout tag="Preços" title="Quanto Custa Instalar Ar Condicionado em São Paulo em 2026?" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
 
-    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. O custo de instalação em SP <strong>varia de obra para obra</strong>, conforme o tipo de equipamento, a quantidade de ambientes, a distância entre as unidades e a dificuldade de acesso.</p>
+    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. A instalação de um split começa em <strong>R$ 1.600</strong> e a de um Multi Split de 2 ambientes em <strong>R$ 4.200</strong>, com mão de obra e materiais, sem o aparelho. O valor final varia, conforme o tipo de equipamento, a quantidade de ambientes, a distância entre as unidades e a dificuldade de acesso.</p>
 
     <p>Neste guia completo, mostramos o que define o preço em São Paulo em 2026, o que está incluso em cada orçamento e como evitar cobranças extras.</p>
 
@@ -931,17 +931,20 @@ export const BlogCustoInstalacao = () => (
           </tr>
         </thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 a 18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 a 4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">18.000 a 36.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 2.000</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 2.800</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.200</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 7.200</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 12.000</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">55.000 a 60.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.800</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">Outras capacidades</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
         </tbody>
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* O valor é definido em orçamento, conforme o equipamento e as condições do local. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso a instalação custa mais do que a de um split comum. Mão de obra e materiais são cobrados e aparecem separados no orçamento. O equipamento não está incluso.</p>
+    <p className="text-sm text-slate-500 italic">* Valores iniciais da New Clima em 2026, já com mão de obra e materiais, para instalação simples, com pouca distância entre as unidades. Tubulação longa ou embutida, altura e difícil acesso aumentam o valor, que é confirmado em orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso custa mais do que um split comum.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que entra no orçamento de instalação?</h2>
 
@@ -1188,7 +1191,7 @@ export const BlogSplitMultiSplitApartamento = () => (
 export const BlogManutencaoConsequencias = () => (
   <BlogPostLayout tag="Manutenção" title="O Que Acontece se Você Não Fizer Manutenção no Ar Condicionado?" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
 
-    <p>Deixar o ar condicionado sem manutenção parece uma economia — mas na prática é um dos erros mais caros que você pode cometer. Uma manutenção preventiva semestral custa em média <strong>R$ 180 a R$ 300</strong>. Um conserto por falta de manutenção pode custar <strong>R$ 800 a R$ 3.000</strong>.</p>
+    <p>Deixar o ar condicionado sem manutenção parece uma economia — mas na prática é um dos erros mais caros que você pode cometer. Uma manutenção preventiva semestral custa <strong>a partir de R$ 390 por aparelho</strong>. A troca de um compressor custa <strong>a partir de R$ 3.000</strong>.</p>
 
     <p>Entenda o que acontece, mês a mês, quando o ar condicionado fica sem manutenção em São Paulo.</p>
 
@@ -1227,11 +1230,11 @@ export const BlogManutencaoConsequencias = () => (
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Acima de 12 meses: risco de quebra total</h2>
 
-    <p>Um compressor que trabalhou em sobrecarga por mais de 12 meses tem grande chance de falhar completamente. A troca de compressor pode custar de R$ 800 a R$ 2.500 — e em muitos casos o custo do conserto supera o valor de um aparelho novo.</p>
+    <p>Um compressor que trabalhou em sobrecarga por mais de 12 meses tem grande chance de falhar completamente. A troca de compressor custa a partir de R$ 3.000 — e em muitos casos o custo do conserto supera o valor de um aparelho novo.</p>
 
     <ul className="list-disc pl-6 space-y-2 my-4">
-      <li>Queima do compressor — conserto R$ 800 a R$ 2.500</li>
-      <li>Queima da placa eletrônica — R$ 400 a R$ 1.200</li>
+      <li>Queima do compressor — troca a partir de R$ 3.000</li>
+      <li>Queima da placa eletrônica — troca a partir de R$ 830</li>
       <li>Danos estruturais por acúmulo de água</li>
       <li>Vida útil reduzida de 12-15 anos para 5-7 anos</li>
     </ul>
@@ -1247,8 +1250,8 @@ export const BlogManutencaoConsequencias = () => (
           </tr>
         </thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Manutenção semestral (6 visitas)</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 1.080 a R$ 1.800</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Sem manutenção + 1 conserto de compressor</td><td className="p-3 border border-slate-200 font-bold text-red-600">R$ 800 a R$ 2.500</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Manutenção semestral (6 visitas)</td><td className="p-3 border border-slate-200 font-bold text-success">A partir de R$ 2.340</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Sem manutenção + 1 conserto de compressor</td><td className="p-3 border border-slate-200 font-bold text-red-600">A partir de R$ 3.000</td></tr>
           <tr className="bg-white"><td className="p-3 border border-slate-200">Sem manutenção + danos por vazamento de água</td><td className="p-3 border border-slate-200 font-bold text-red-600">R$ 2.000 a R$ 8.000</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Economia de energia com manutenção (30%)</td><td className="p-3 border border-slate-200 font-bold text-success">- R$ 900 a R$ 1.500</td></tr>
         </tbody>
@@ -1268,7 +1271,7 @@ export const BlogManutencaoConsequencias = () => (
 
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Agende sua manutenção preventiva em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">Manutenção a partir de R$ 180 · Todas as marcas · Garantia de 90 dias · Resposta em até 2h</p>
+      <p className="text-slate-600 text-sm mb-4">Manutenção a partir de R$ 390 · Todas as marcas · Garantia de 90 dias · Resposta em até 2h</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20agendar%20uma%20manutenção%20preventiva%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">
         Agendar Manutenção pelo WhatsApp
       </a>
@@ -1408,7 +1411,7 @@ export const BlogConsumo = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Conta de luz alta? Pode ser o ar condicionado sem manutenção.</h3>
-      <p className="text-slate-600 text-sm mb-4">Manutenção preventiva reduz o consumo em até 30% · A partir de R$ 180</p>
+      <p className="text-slate-600 text-sm mb-4">Manutenção preventiva reduz o consumo em até 30% · A partir de R$ 390</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Minha%20conta%20de%20luz%20aumentou%20e%20quero%20verificar%20o%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Agendar Manutenção</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1464,7 +1467,7 @@ export const BlogQuantoGasta = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Conta de luz alta? Manutenção resolve.</h3>
-      <p className="text-slate-600 text-sm mb-4">Limpeza e regulagem reduzem o consumo em até 30% · A partir de R$ 180 · São Paulo e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Limpeza e regulagem reduzem o consumo em até 30% · A partir de R$ 390 · São Paulo e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20reduzir%20o%20gasto%20do%20meu%20ar%20condicionado%20na%20conta%20de%20luz." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Agendar Manutenção</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1568,7 +1571,7 @@ export const BlogDesligaSozinho = () => (
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Ar condicionado desligando sozinho pode pegar fogo?</h3>
     <p>Em casos de problema elétrico (curto na placa ou fiação), existe risco. Se o desligamento vier acompanhado de cheiro de queimado, desligue imediatamente na chave geral e chame um técnico.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Quanto custa consertar ar condicionado que desliga sozinho?</h3>
-    <p>Depende da causa. Limpeza de filtro: R$ 0 (pode fazer em casa). Recarga de gás: R$ 200 a R$ 400. Troca de sensor: R$ 150 a R$ 350. Troca de placa: R$ 400 a R$ 1.200. Troca de compressor: R$ 800 a R$ 2.500.</p>
+    <p>Depende da causa. Limpeza de filtro: R$ 0 (pode fazer em casa). Recarga de gás: a partir de R$ 450. Troca de placa: a partir de R$ 830. Troca de compressor: a partir de R$ 3.000. Troca de sensor: sob orçamento.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso usar o ar condicionado enquanto ele desliga sozinho?</h3>
     <p>Não recomendamos. Continuar usando enquanto o problema persiste pode agravar a situação — especialmente se a causa for superaquecimento do compressor ou problema elétrico.</p>
   </BlogPostLayout>
@@ -1615,7 +1618,7 @@ export const BlogVidaUtil = () => (
     </ul>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Seu ar condicionado tem mais de 5 anos sem manutenção?</h3>
-      <p className="text-slate-600 text-sm mb-4">Manutenção preventiva agora evita problemas maiores · A partir de R$ 180 · São Paulo e ABC</p>
+      <p className="text-slate-600 text-sm mb-4">Manutenção preventiva agora evita problemas maiores · A partir de R$ 390 · São Paulo e ABC</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Quero%20fazer%20manutenção%20preventiva%20no%20meu%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Agendar Manutenção</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1705,7 +1708,7 @@ export const BlogFuncaoDry = () => (
     <p>Para uso doméstico em São Paulo, o modo Dry do ar condicionado é suficiente para a maioria das situações. Desumidificadores dedicados são indicados para ambientes com umidade muito alta e persistente — como subsolos, adegas ou locais com problema de infiltração.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Seu ar condicionado não tem modo Dry ou está com problema?</h3>
-      <p className="text-slate-600 text-sm mb-4">Verificamos o funcionamento de todos os modos · Manutenção a partir de R$ 180</p>
+      <p className="text-slate-600 text-sm mb-4">Verificamos o funcionamento de todos os modos · Manutenção a partir de R$ 390</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20verificar%20o%20funcionamento%20do%20meu%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Falar com Técnico</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -1755,12 +1758,12 @@ export const BlogGas = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Quanto custa a recarga de gás em SP?</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
-        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Serviço</th><th className="p-3 text-left border border-primary">Preço médio em SP (2026)</th></tr></thead>
+        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Serviço</th><th className="p-3 text-left border border-primary">Preço New Clima (2026)</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Verificação de gás (diagnóstico)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 80 a R$ 150</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga R32 (split 9.000-12.000 BTUs)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 200 a R$ 350</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Recarga R410A (split 9.000-12.000 BTUs)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 250 a R$ 400</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Detecção de vazamento + recarga</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 350 a R$ 600</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Verificação de gás (diagnóstico)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 190 (visita técnica, descontada se você aprovar o serviço)</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga R32 (split 9.000-12.000 BTUs)</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 450</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Recarga R410A (split 9.000-12.000 BTUs)</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 450</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Detecção de vazamento + recarga</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 780</td></tr>
         </tbody>
       </table>
     </div>
@@ -1785,19 +1788,19 @@ export const BlogGas = () => (
 
 export const BlogNaoGela = () => (
   <BlogPostLayout tag="Problemas" title="Ar Condicionado Não Gela: 7 Causas e Como Resolver em SP" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
-    <p>Ligar o ar condicionado e ele não gelar é um dos problemas mais frustrantes — especialmente no verão em São Paulo. A boa notícia é que na maioria dos casos o problema tem solução rápida e sem alto custo.</p>
+    <p>Ligar o ar condicionado e ele não gelar é um dos problemas mais frustrantes — especialmente no verão em São Paulo. A boa notícia é que na maioria dos casos o problema tem solução.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">1. Filtro sujo ou entupido</h2>
     <p>A causa mais comum. O filtro sujo restringe o fluxo de ar — o aparelho fica ligado mas não consegue resfriar o ambiente. <strong>Solução:</strong> retire, lave com água, seque completamente e recoloque.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">2. Gás refrigerante baixo</h2>
     <p>O gás é responsável pelo resfriamento. Com vazamento, o sistema perde capacidade gradualmente. <strong>Solução:</strong> recarga de gás com verificação e reparo do vazamento. Sem corrigir o vazamento a recarga não resolve.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">3. Compressor com defeito</h2>
-    <p>Quando o compressor falha, o aparelho não circula o gás e para de gelar. <strong>Como identificar:</strong> a condensadora não vibra quando ligada. <strong>Custo:</strong> R$ 800 a R$ 2.500.</p>
+    <p>Quando o compressor falha, o aparelho não circula o gás e para de gelar. <strong>Como identificar:</strong> a condensadora não vibra quando ligada. <strong>Custo:</strong> a partir de R$ 3.000.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">4. Condensadora sem ventilação</h2>
     <p>Unidade externa bloqueada superaquece e corta o resfriamento. <strong>Solução:</strong> garantir 30cm de espaço ao redor da condensadora.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">5. Capacitor com defeito</h2>
-    <p>O capacitor ajuda o compressor a dar partida. Com defeito, o sistema não resfria bem. <strong>Custo:</strong> R$ 100 a R$ 250 — peça barata, serviço rápido.</p>
+    <p>O capacitor ajuda o compressor a dar partida. Com defeito, o sistema não resfria bem. <strong>Custo:</strong> sob orçamento, após o diagnóstico.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">6. Sensor de temperatura com defeito</h2>
-    <p>O termistor com defeito envia leituras erradas à placa — o sistema entende que a temperatura foi atingida e para de gelar. <strong>Custo:</strong> R$ 150 a R$ 300.</p>
+    <p>O termistor com defeito envia leituras erradas à placa — o sistema entende que a temperatura foi atingida e para de gelar. <strong>Custo:</strong> sob orçamento, após o diagnóstico.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">7. Ambiente maior do que o BTU do equipamento</h2>
     <p>Um equipamento subdimensionado nunca consegue gelar adequadamente em dias de calor intenso. <strong>Solução:</strong> segundo equipamento ou troca por maior capacidade.</p>
     <div className="overflow-x-auto my-6">
@@ -1805,10 +1808,10 @@ export const BlogNaoGela = () => (
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Causa</th><th className="p-3 text-left border border-primary">Custo estimado</th></tr></thead>
         <tbody>
           <tr className="bg-white"><td className="p-3 border border-slate-200">Filtro sujo</td><td className="p-3 border border-slate-200 font-bold text-success">Gratuito</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga de gás + reparo</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 200 a R$ 500</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Capacitor</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 100 a R$ 250</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Sensor/termistor</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 150 a R$ 300</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Compressor</td><td className="p-3 border border-slate-200 font-bold text-red-600">R$ 800 a R$ 2.500</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga de gás + reparo</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 780</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Capacitor</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Sensor/termistor</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Compressor</td><td className="p-3 border border-slate-200 font-bold text-red-600">A partir de R$ 3.000</td></tr>
         </tbody>
       </table>
     </div>
@@ -1863,7 +1866,7 @@ export const BlogPingandoAgua = () => (
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">É normal pingar um pouco de água?</h3>
     <p>Não dentro de casa. A água deve ser drenada para fora. Qualquer gotejamento interno indica problema no sistema de drenagem.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Quanto custa desentupir o dreno?</h3>
-    <p>Em média R$ 80 a R$ 150 isoladamente, ou incluso na manutenção preventiva (R$ 180 a R$ 300).</p>
+    <p>O valor depende do acesso e do grau de entupimento, por isso é passado em orçamento. A limpeza do dreno já faz parte da manutenção preventiva, a partir de R$ 390 por aparelho.</p>
     <h3 className="text-lg font-bold text-slate-800 mt-6 mb-2">Posso desentupir o dreno sozinho?</h3>
     <p>Com pera de borracha na saída do dreno é possível em alguns casos. Entupimento interno requer técnico com equipamento adequado.</p>
   </BlogPostLayout>
@@ -1878,11 +1881,11 @@ export const BlogLimpezaSP = () => (
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Quanto custa a limpeza em SP em 2026?</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
-        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Serviço</th><th className="p-3 text-left border border-primary">Preço médio SP</th></tr></thead>
+        <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Serviço</th><th className="p-3 text-left border border-primary">Preço New Clima</th></tr></thead>
         <tbody>
           <tr className="bg-white"><td className="p-3 border border-slate-200">Limpeza de filtros (usuário)</td><td className="p-3 border border-slate-200 font-bold text-success">Gratuito</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Higienização profissional</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 500 a R$ 550</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Manutenção preventiva completa</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 180 a R$ 350</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Manutenção preventiva completa</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 390</td></tr>
           <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Higienização para clínicas (ANVISA)</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 550 a R$ 700</td></tr>
         </tbody>
       </table>
@@ -1924,11 +1927,11 @@ export const BlogConsertoSP = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Defeito</th><th className="p-3 text-left border border-primary">Sintoma</th><th className="p-3 text-left border border-primary">Custo estimado</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Dreno entupido</td><td className="p-3 border border-slate-200">Água pingando</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 80 a R$ 150</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga de gás</td><td className="p-3 border border-slate-200">Não gela</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 200 a R$ 400</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Troca de capacitor</td><td className="p-3 border border-slate-200">Não liga ou desliga sozinho</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 100 a R$ 250</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Troca de placa eletrônica</td><td className="p-3 border border-slate-200">Erros no display</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 400 a R$ 1.200</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Troca de compressor</td><td className="p-3 border border-slate-200">Não gela, compressor não liga</td><td className="p-3 border border-slate-200 font-bold text-red-600">R$ 800 a R$ 2.500</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Dreno entupido</td><td className="p-3 border border-slate-200">Água pingando</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Recarga de gás</td><td className="p-3 border border-slate-200">Não gela</td><td className="p-3 border border-slate-200 font-bold text-success">A partir de R$ 450</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Troca de capacitor</td><td className="p-3 border border-slate-200">Não liga ou desliga sozinho</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Troca de placa eletrônica</td><td className="p-3 border border-slate-200">Erros no display</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 830</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Troca de compressor</td><td className="p-3 border border-slate-200">Não gela, compressor não liga</td><td className="p-3 border border-slate-200 font-bold text-red-600">A partir de R$ 3.000</td></tr>
         </tbody>
       </table>
     </div>
@@ -1974,22 +1977,22 @@ export const BlogManutencaoPreventivaSP = () => (
       <li>Relatório técnico com as condições do equipamento</li>
     </ul>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Preventiva x corretiva: a diferença de custo</h2>
-    <p>A preventiva é como a revisão do carro — muito mais barata do que o conserto após a quebra. Um filtro sujo aumenta 30% o consumo de energia. Sem manutenção por 12 meses o compressor pode falhar — custo de R$ 800 a R$ 2.500 vs R$ 180 a R$ 300 da preventiva.</p>
+    <p>A preventiva é como a revisão do carro — muito mais barata do que o conserto após a quebra. Um filtro sujo aumenta 30% o consumo de energia. Sem manutenção por 12 meses o compressor pode falhar — troca a partir de R$ 3.000, contra R$ 390 da preventiva.</p>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Preços em SP em 2026</h2>
     <div className="overflow-x-auto my-6">
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Atendimento</th><th className="p-3 text-left border border-primary">Frequência</th><th className="p-3 text-left border border-primary">Custo</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Residencial (1 equipamento)</td><td className="p-3 border border-slate-200">Semestral</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 180 a R$ 300</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Residencial (2 a 4 equipamentos)</td><td className="p-3 border border-slate-200">Semestral</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 280 a R$ 500</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Comercial (até 5 equipamentos)</td><td className="p-3 border border-slate-200">Trimestral</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 400 a R$ 800/visita</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Contrato anual empresa</td><td className="p-3 border border-slate-200">Mensal ou trimestral</td><td className="p-3 border border-slate-200 font-bold text-success">A partir de R$ 350/mês</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Residencial (1 equipamento)</td><td className="p-3 border border-slate-200">Semestral</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 390</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Residencial (2 a 4 equipamentos)</td><td className="p-3 border border-slate-200">Semestral</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 390 por aparelho</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Comercial (até 5 equipamentos)</td><td className="p-3 border border-slate-200">Trimestral</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 280 por aparelho</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Contrato anual empresa</td><td className="p-3 border border-slate-200">Mensal ou trimestral</td><td className="p-3 border border-slate-200 font-bold text-success">A partir de R$ 900/mês</td></tr>
         </tbody>
       </table>
     </div>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Agende a manutenção preventiva em SP</h3>
-      <p className="text-slate-600 text-sm mb-4">A partir de R$ 180 · Todas as marcas · Relatório técnico incluso · Garantia 90 dias</p>
+      <p className="text-slate-600 text-sm mb-4">A partir de R$ 390 · Todas as marcas · Relatório técnico incluso · Garantia 90 dias</p>
       <a href="https://api.whatsapp.com/send/?phone=5511963462516&text=Olá!%20Gostaria%20de%20agendar%20manutenção%20preventiva%20de%20ar%20condicionado." rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-success text-white font-bold py-3 px-6 rounded-xl text-sm hover:-translate-y-0.5 transition-all">Agendar Manutenção Preventiva</a>
     </div>
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Perguntas frequentes</h2>
@@ -2189,11 +2192,11 @@ export const BlogNaoLiga = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Causa</th><th className="p-3 text-left border border-primary">Sintoma adicional</th><th className="p-3 text-left border border-primary">Custo estimado</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Capacitor de partida com defeito</td><td className="p-3 border border-slate-200">Zumbido mas não liga</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 100 a R$ 250</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Placa eletrônica com defeito</td><td className="p-3 border border-slate-200">Nenhuma reação ao comando</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 400 a R$ 1.200</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Fusível queimado</td><td className="p-3 border border-slate-200">Sem nenhuma indicação</td><td className="p-3 border border-slate-200 font-bold text-success">R$ 50 a R$ 150</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Compressor travado</td><td className="p-3 border border-slate-200">Disjuntor cai ao ligar</td><td className="p-3 border border-slate-200 font-bold text-red-600">R$ 800 a R$ 2.500</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Problema na fiação</td><td className="p-3 border border-slate-200">Cheiro de queimado</td><td className="p-3 border border-slate-200 font-bold text-primary">R$ 150 a R$ 400</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Capacitor de partida com defeito</td><td className="p-3 border border-slate-200">Zumbido mas não liga</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Placa eletrônica com defeito</td><td className="p-3 border border-slate-200">Nenhuma reação ao comando</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 830</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Fusível queimado</td><td className="p-3 border border-slate-200">Sem nenhuma indicação</td><td className="p-3 border border-slate-200 font-bold text-success">Sob orçamento</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Compressor travado</td><td className="p-3 border border-slate-200">Disjuntor cai ao ligar</td><td className="p-3 border border-slate-200 font-bold text-red-600">A partir de R$ 3.000</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Problema na fiação</td><td className="p-3 border border-slate-200">Cheiro de queimado</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
         </tbody>
       </table>
     </div>
