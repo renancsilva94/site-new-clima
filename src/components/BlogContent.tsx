@@ -123,14 +123,14 @@ export const BlogApartamento = () => (
       <table className="w-full border-collapse text-sm">
         <thead><tr className="bg-primary text-white"><th className="p-3 text-left border border-primary">Tipo</th><th className="p-3 text-left border border-primary">Custo de instalação</th><th className="p-3 text-left border border-primary">Observação</th></tr></thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split com infra embutida</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td><td className="p-3 border border-slate-200">Tubulação dentro da parede</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.200</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 7.200</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split simples (1 cômodo)</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td><td className="p-3 border border-slate-200">Infraestrutura aparente</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split com infra embutida</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td><td className="p-3 border border-slate-200">Tubulação dentro da parede</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split 2 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td><td className="p-3 border border-slate-200">1 condensadora externa</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split 3 cômodos</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td><td className="p-3 border border-slate-200">Ideal para aptos 2/3 quartos</td></tr>
         </tbody>
       </table>
     </div>
-    <p className="text-sm text-slate-500 italic">* Valores iniciais da New Clima em 2026, já com mão de obra e materiais, para instalação simples, com pouca distância entre as unidades. Tubulação longa ou embutida, altura e difícil acesso aumentam o valor, que é confirmado em orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos.</p>
+    <p className="text-sm text-slate-500 italic">* O valor depende do equipamento, da distância entre as unidades, do tipo de tubulação e do acesso ao local. Mão de obra e materiais são cobrados e aparecem separados no orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos.</p>
     <div className="bg-ice rounded-2xl p-6 my-8 border border-primary/10">
       <h3 className="text-lg font-bold text-primary mb-2">Instale com quem conhece os condomínios de SP</h3>
       <p className="text-slate-600 text-sm mb-4">Obra limpa · Aprovada pelo síndico · Orçamento pelo WhatsApp · Garantia de 1 ano</p>
@@ -915,7 +915,7 @@ export const BlogCustoPMOC = () => (
 export const BlogCustoInstalacao = () => (
   <BlogPostLayout tag="Preços" title="Quanto Custa Instalar Ar Condicionado em São Paulo em 2026?" date="26 de Junho, 2026" author="Equipe Técnica New Clima">
 
-    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. A instalação de um split começa em <strong>R$ 1.600</strong> e a de um Multi Split de 2 ambientes em <strong>R$ 4.200</strong>, com mão de obra e materiais, sem o aparelho. O valor final varia, conforme o tipo de equipamento, a quantidade de ambientes, a distância entre as unidades e a dificuldade de acesso.</p>
+    <p>Instalar ar condicionado em São Paulo é um investimento que vale a pena — mas saber o preço certo antes de contratar evita surpresas. O custo de instalação em SP <strong>varia de obra para obra</strong>, conforme o tipo de equipamento, a quantidade de ambientes, a distância entre as unidades e a dificuldade de acesso.</p>
 
     <p>Neste guia completo, mostramos o que define o preço em São Paulo em 2026, o que está incluso em cada orçamento e como evitar cobranças extras.</p>
 
@@ -931,20 +931,20 @@ export const BlogCustoInstalacao = () => (
           </tr>
         </thead>
         <tbody>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 1.600</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 2.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 2.800</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.200</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 7.200</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 12.000</td></tr>
-          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">55.000 a 60.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">A partir de R$ 4.800</td></tr>
-          <tr className="bg-white"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">Outras capacidades</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob orçamento</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">9.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">12.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">18.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Split Hi-Wall</td><td className="p-3 border border-slate-200">24.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">2 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">3 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Multi Split</td><td className="p-3 border border-slate-200">4 ambientes</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-slate-50"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">55.000 a 60.000 BTUs</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
+          <tr className="bg-white"><td className="p-3 border border-slate-200">Cassete / Piso-Teto</td><td className="p-3 border border-slate-200">Outras capacidades</td><td className="p-3 border border-slate-200 font-bold text-primary">Sob consulta</td></tr>
         </tbody>
       </table>
     </div>
 
-    <p className="text-sm text-slate-500 italic">* Valores iniciais da New Clima em 2026, já com mão de obra e materiais, para instalação simples, com pouca distância entre as unidades. Tubulação longa ou embutida, altura e difícil acesso aumentam o valor, que é confirmado em orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso custa mais do que um split comum.</p>
+    <p className="text-sm text-slate-500 italic">* O valor depende do equipamento, da distância entre as unidades, do tipo de tubulação e do acesso ao local. Mão de obra e materiais são cobrados e aparecem separados no orçamento. O aparelho e o ponto elétrico 220 V não estão inclusos. No Multi Split, cada ambiente tem sua própria unidade interna, com tubulação, dreno e cabos até a condensadora, por isso custa mais do que um split comum.</p>
 
     <h2 className="text-2xl font-bold text-primary mt-8 mb-4">O que entra no orçamento de instalação?</h2>
 
